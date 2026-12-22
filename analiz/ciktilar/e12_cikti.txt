@@ -1,0 +1,30 @@
+1/164 kişi okundu
+21/164 kişi okundu
+41/164 kişi okundu
+61/164 kişi okundu
+81/164 kişi okundu
+101/164 kişi okundu
+121/164 kişi okundu
+141/164 kişi okundu
+161/164 kişi okundu
+E12 — yöntem başına özet (CV yüzde puanı; [HC3 ya da Welch %95 GA])
+    Y0_20N n=164 aralık=100 atılan=0 ort=0.380s HSfark=nanms TOfark=nanms
+           CV PD 9.89 K 7.82 | Eşl 1.23 [0.08;2.39] p=0.0368 | M0 1.98 [1.08;2.89] p=2.72e-05 | M1 1.28 [0.29;2.27] p=0.0113 | Şiddet 0.98 [0.35;1.62] p=0.00282 (n=90) | ICC 1.000 rho 1.000
+   Y1_egim n=164 aralık=99 atılan=0 ort=0.492s HSfark=20ms TOfark=-80ms
+           CV PD 6.67 K 5.66 | Eşl 0.46 [-0.44;1.36] p=0.316 | M0 0.97 [0.28;1.66] p=0.00595 | M1 0.33 [-0.48;1.15] p=0.424 | Şiddet 0.52 [-0.03;1.06] p=0.0621 (n=90) | ICC 0.451 rho 0.652
+  Y2_taban n=164 aralık=99 atılan=2 ort=0.330s HSfark=-20ms TOfark=20ms
+           CV PD 13.39 K 10.25 | Eşl 1.57 [-0.76;3.90] p=0.185 | M0 3.01 [1.36;4.65] p=0.000423 | M1 2.41 [0.13;4.69] p=0.0383 | Şiddet 0.72 [-0.41;1.84] p=0.209 (n=90) | ICC 0.558 rho 0.915
+ Y3_tepe10 n=164 aralık=99 atılan=13 ort=0.428s HSfark=10ms TOfark=-30ms
+           CV PD 12.77 K 8.03 | Eşl 2.65 [-0.58;5.88] p=0.106 | M0 4.52 [2.11;6.93] p=0.000287 | M1 4.07 [1.21;6.92] p=0.00555 | Şiddet 2.48 [0.64;4.31] p=0.00882 (n=90) | ICC 0.344 rho 0.691
+
+Doğrulama (önceden belirlenen):
+  Y0: beklenen (1.98, 1.28, 0.98), bulunan (np.float64(1.98), np.float64(1.28), np.float64(0.98)) → TAMAM
+  Y0 kişi bazlı CV ile CV_ana en büyük fark: 0.00e+00
+  Y2 HS ≤ 0 ms ve TO ≥ 0 ms: True
+  Y3 HS ≥ 0 ms ve TO ≤ 0 ms: True
+  PD–kontrol farkı (M0, M1, eşleştirmeli) tüm yöntemlerde pozitif: True
+  M1 GA'sı 0'ı dışarıda bırakan yöntem: 3 / 4
+  Şiddet eğimi tüm yöntemlerde pozitif: True
+  Şiddet GA'sı 0'ı dışarıda bırakan yöntem: 2 / 4
+
+Kaydedildi: e12_kisi_cv_yontem.csv, tablo_e12_olay_yontemleri.csv

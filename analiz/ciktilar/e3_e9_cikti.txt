@@ -1,0 +1,74 @@
+
+======== ÇEKİRDEK ANALİZLER (Hücre 4–6 tekrarı) ========
+
+-- CV_ana
+   PD ort / Kontrol ort (tüm): 9.89 / 7.82
+   Eşleştirilmiş (Student): 1.233 p=0.0424 d=0.42
+   M0: 1.980 [1.075; 2.886] p=2.72e-05
+   M1 (hız ayarlı): 1.283 [0.295; 2.271] p=0.0113
+   Dışarıda − aralıkta (PD): 1.767 Welch p=0.0201
+   Birincil şiddet (10 UPDRS): 0.982 [0.347; 1.617] p=0.00282
+   İkincil Holm p (motor, H&Y): 0.0269, 0.112
+
+-- CV_cop
+   PD ort / Kontrol ort (tüm): 6.12 / 4.17
+   Eşleştirilmiş (Student): 1.283 p=0.00664 d=0.57
+   M0: 1.949 [1.066; 2.832] p=2.34e-05
+   M1 (hız ayarlı): 0.860 [0.038; 1.682] p=0.0405
+   Dışarıda − aralıkta (PD): 2.376 Welch p=0.00212
+   Birincil şiddet (10 UPDRS): 0.691 [0.079; 1.303] p=0.0274
+   İkincil Holm p (motor, H&Y): 0.287, 0.287
+
+-- CV_iki_ayak
+   PD ort / Kontrol ort (tüm): 10.53 / 8.29
+   Eşleştirilmiş (Student): 1.422 p=0.0106 d=0.54
+   M0: 2.144 [1.261; 3.028] p=3.71e-06
+   M1 (hız ayarlı): 1.342 [0.341; 2.342] p=0.00892
+   Dışarıda − aralıkta (PD): 2.021 Welch p=0.01
+   Birincil şiddet (10 UPDRS): 0.794 [0.060; 1.529] p=0.0344
+   İkincil Holm p (motor, H&Y): 0.127, 0.0684
+
+-- CV_iki_ayak_cop
+   PD ort / Kontrol ort (tüm): 7.01 / 4.63
+   Eşleştirilmiş (Student): 1.405 p=0.00511 d=0.59
+   M0: 2.376 [1.472; 3.281] p=6.28e-07
+   M1 (hız ayarlı): 1.023 [0.114; 1.932] p=0.0276
+   Dışarıda − aralıkta (PD): 2.601 Welch p=0.0014
+   Birincil şiddet (10 UPDRS): 0.472 [-0.193; 1.136] p=0.162
+   İkincil Holm p (motor, H&Y): 0.544, 0.207
+
+======== E3 MODEL TANILARI ========
+CV_ana M1: Shapiro p=5.19e-05 | Breusch-Pagan p=0.109 | en büyük VIF=1.51 | en büyük Cook=0.117
+      hız spline (df=3): PD 1.497 [0.518; 2.476] p=0.00294
+      log(CV): PD 0.1693 → %18.4 değişim, p=0.00471
+CV_ana Şiddet: Shapiro p=0.00225 | Breusch-Pagan p=0.126 | en büyük VIF=1.56 | en büyük Cook=0.126
+      hız spline (df=3): UPDRS10 0.860 [0.281; 1.440] p=0.00411
+      log(CV): UPDRS10 0.0985 → %10.4 değişim, p=0.00222
+CV_cop M1: Shapiro p=2.79e-12 | Breusch-Pagan p=0.121 | en büyük VIF=1.51 | en büyük Cook=0.158
+      hız spline (df=3): PD 1.190 [0.414; 1.967] p=0.00289
+      log(CV): PD 0.2071 → %23.0 değişim, p=0.00376
+CV_cop Şiddet: Shapiro p=2.59e-06 | Breusch-Pagan p=0.0819 | en büyük VIF=1.56 | en büyük Cook=0.198
+      hız spline (df=3): UPDRS10 0.592 [0.019; 1.165] p=0.043
+      log(CV): UPDRS10 0.1051 → %11.1 değişim, p=0.0176
+
+======== E4 ALT ÇALIŞMA HETEROJENLİĞİ ========
+CV_ana M1 PD farkı: Ga 0.99±0.68, Ju 0.35±1.06, Si 2.14±0.80 | DL birleşik 1.26 [0.32; 2.19] | Q p=0.351, I²=%5 | etkileşim F p=0.852
+CV_ana Şiddet eğimi: Ga 0.53±0.45, Ju 1.85±0.92, Si 1.04±0.47 | DL birleşik 0.90 [0.30; 1.50] | Q p=0.402, I²=%0 | etkileşim F p=0.386
+CV_cop M1 PD farkı: Ga 1.47±0.56, Ju 0.47±0.97, Si 0.90±0.59 | DL birleşik 1.09 [0.36; 1.82] | Q p=0.62, I²=%0 | etkileşim F p=0.085
+CV_cop Şiddet eğimi: Ga 0.12±0.48, Ju 1.40±0.97, Si 0.85±0.34 | DL birleşik 0.67 [0.11; 1.22] | Q p=0.341, I²=%7 | etkileşim F p=0.543
+
+======== E5 ARACILIK (PD → hız → CV) ========
+CV_ana: toplam 1.980 [1.073; 2.848] | doğrudan 1.283 [0.332; 2.238] | dolaylı (hız üzerinden) 0.698 [0.019; 1.407] | aracılık oranı %35
+CV_cop: toplam 1.949 [1.057; 2.816] | doğrudan 0.860 [0.066; 1.677] | dolaylı (hız üzerinden) 1.089 [0.380; 1.840] | aracılık oranı %56
+
+======== E6 SEÇİM YANLILIĞININ NİCELLEŞTİRİLMESİ ========
+CV_ana: örtüşme ağırlıklı PD farkı 1.544 [0.487; 2.601] p=0.00445 | aralık dışı PD'de ek fark (PD×dışarıda) -0.164, p=0.874
+CV_cop: örtüşme ağırlıklı PD farkı 1.145 [0.396; 1.894] p=0.00294 | aralık dışı PD'de ek fark (PD×dışarıda) -0.990, p=0.317
+Aralıktaki − dışarıdaki PD, yaş+çalışma ayarlı UPDRS: -6.031 [-11.219; -0.844] p=0.0232
+Aralıktaki − dışarıdaki PD, yaş+çalışma ayarlı HoehnYahr: -0.069 [-0.227; 0.090] p=0.391
+CV_ana şiddet eğimi aralık içi/dışı farklı mı (UPDRS10×aralık): 0.434 [-0.699; 1.567] p=0.448
+CV_cop şiddet eğimi aralık içi/dışı farklı mı (UPDRS10×aralık): 0.283 [-0.854; 1.419] p=0.622
+
+======== E8 KESİNLİK / DUYARLILIK GÜCÜ (birincil şiddet modeli) ========
+CV_ana: n=90, eğim SE=0.319 → %80 güçle saptanabilecek en küçük eğim ≈ 0.894 CV puanı / 10 UPDRS (= 0.26 SS); bulunan 0.982
+CV_cop: n=90, eğim SE=0.308 → %80 güçle saptanabilecek en küçük eğim ≈ 0.862 CV puanı / 10 UPDRS (= 0.25 SS); bulunan 0.691

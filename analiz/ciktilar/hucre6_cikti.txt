@@ -1,0 +1,43 @@
+(c) SEÇİM YANLILIĞI — PD hastaları
+Hız grubuna göre sayı: {'aralıkta': 54, 'yavaş (<1,0)': 34, 'hızlı (>1,3)': 4}
+              UPDRS       UPDRSM       HoehnYahr          Age       CV_ana       CV_donus_ayikli      
+               mean count   mean count      mean count   mean count   mean count            mean count
+Hiz_grubu                                                                                             
+aralıkta      29.94    53  18.77    53      2.19    54  63.19    54   9.16    54            4.20    54
+hızlı (>1,3)  27.00     4  15.75     4      2.00     4  65.50     4   8.75     4            3.64     4
+yavaş (<1,0)  35.21    33  20.91    33      2.37    34  70.88    34  11.18    34            6.82    34
+
+Aralıkta (n = 54) ve dışarıda (n = 38) karşılaştırma:
+  UPDRS            dışarıda  34.32 | aralıkta  29.94 | fark   4.38 | Welch p 0.1 | Mann-Whitney p 0.145
+  UPDRSM           dışarıda  20.35 | aralıkta  18.77 | fark   1.58 | Welch p 0.358 | Mann-Whitney p 0.443
+  HoehnYahr        dışarıda   2.33 | aralıkta   2.19 | fark   0.13 | Welch p 0.069 | Mann-Whitney p 0.0741
+  Age              dışarıda  70.32 | aralıkta  63.19 | fark   7.13 | Welch p 0.000169 | Mann-Whitney p 0.000245
+  CV_ana           dışarıda  10.92 | aralıkta   9.16 | fark   1.77 | Welch p 0.0201 | Mann-Whitney p 0.0204
+  CV_donus_ayikli  dışarıda   6.48 | aralıkta   4.20 | fark   2.28 | Welch p 0.000875 | Mann-Whitney p 8.18e-06
+  Yalnız yavaşlar vs aralıkta — UPDRS: 35.21 vs 29.94, Mann-Whitney p 0.0846
+  Yalnız yavaşlar vs aralıkta — HoehnYahr: 2.37 vs 2.19, Mann-Whitney p 0.0237
+
+(b) ŞİDDET — yalnız PD (katsayı: 10 UPDRS puanı veya 1 H&Y basamağı başına CV değişimi)
+          Sonuç                 Şiddet Hız ayarı  n  Katsayı      HC3 %95 GA        p Bootstrap %95 GA Birincil
+         CV_ana UPDRS toplam (10 puan)       yok 90    1.184  [0.550, 1.818] 0.000363                          
+         CV_ana UPDRS toplam (10 puan)       var 90    0.982  [0.347, 1.617]  0.00282   [0.410, 1.654]     EVET
+         CV_ana  UPDRS motor (10 puan)       yok 90    1.588  [0.620, 2.557]  0.00159                          
+         CV_ana  UPDRS motor (10 puan)       var 90    1.289  [0.273, 2.304]   0.0135   [0.355, 2.325]         
+         CV_ana Hoehn-Yahr (1 basamak)       yok 92    3.074  [0.097, 6.051]   0.0432                          
+         CV_ana Hoehn-Yahr (1 basamak)       var 92    2.205 [-0.527, 4.937]    0.112  [-0.269, 4.814]         
+CV_donus_ayikli UPDRS toplam (10 puan)       yok 90    0.776  [0.210, 1.342]  0.00781                          
+CV_donus_ayikli UPDRS toplam (10 puan)       var 90    0.381 [-0.056, 0.817]   0.0869   [0.003, 0.876]         
+CV_donus_ayikli  UPDRS motor (10 puan)       yok 90    0.739 [-0.013, 1.491]   0.0539                          
+CV_donus_ayikli  UPDRS motor (10 puan)       var 90    0.181 [-0.406, 0.769]    0.541  [-0.332, 0.837]         
+CV_donus_ayikli Hoehn-Yahr (1 basamak)       yok 92    3.398  [0.388, 6.408]   0.0274                          
+CV_donus_ayikli Hoehn-Yahr (1 basamak)       var 92    1.896 [-0.217, 4.008]    0.078  [-0.026, 4.012]         
+
+UPDRS dağılımı alt çalışmaya göre (PD):
+      UPDRS             UPDRSM             HoehnYahr          
+       mean   min   max   mean   min   max      mean  min  max
+Study                                                         
+Ga     33.4  15.0  63.0   18.2   5.0  36.0       2.3  2.0  3.0
+Ju     24.9  13.0  43.0   15.8   8.0  25.0       2.4  2.0  3.0
+Si     36.4  15.0  70.0   23.7  12.0  44.0       2.1  2.0  2.5
+
+Hız ile şiddet ilişkisi (PD): Spearman UPDRS–hız r = -0.074 (p 0.488), H&Y–hız r = -0.278 (p 0.00729)

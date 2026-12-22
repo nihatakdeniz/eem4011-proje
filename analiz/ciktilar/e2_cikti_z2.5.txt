@@ -1,0 +1,6 @@
+Eşik z = 2.5
+(a) Bulunan vs beklenen dönüş sayısı: Spearman r = 0.521 (p 8.4e-13); ortalama mutlak fark = 2.98; ortalama bulunan 6.87, beklenen 4.74
+    Alt çalışmaya göre (bulunan / beklenen ortalama): {'Ga': '8.4/5.0', 'Ju': '5.5/3.7', 'Si': '6.9/5.4'}
+(b) Dönüşler arası süre / (25 m / hız): medyan 0.55, çeyrekler 0.35–0.93
+    Atılan aralık oranı: medyan %16.4; en az kalan aralık 20
+    Grup ortalaması CV_cop: {'Kontrol': 4.59, 'PD': 6.49}

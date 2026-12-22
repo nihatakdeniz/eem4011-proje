@@ -1,0 +1,7 @@
+Tepe eşiği = 1.25
+(a) Bulunan vs beklenen: Spearman r = 0.752 (p 3.8e-31); ort. mutlak fark 0.84; ort. bulunan 3.62 / beklenen 4.14
+    Alt çalışmaya göre: {'Ga': '5.0/5.0', 'Ju': '2.9/3.7', 'Si': '3.2/3.9'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '4.0/4.4', 'PD': '3.4/3.9'}
+(b) Dönüşler arası / (koridor / hız): medyan 1.06, çeyrekler 1.02–1.09
+    Atılan aralık: medyan %11.7; en az kalan 29
+    Grup ortalaması CV_cop: {'Kontrol': 4.17, 'PD': 6.12}

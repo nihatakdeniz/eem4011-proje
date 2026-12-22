@@ -1,0 +1,10 @@
+Kişi 164, tekrar 2000, bootstrap 1000; örtüşmeye izin verilen çekim: 0
+ICC tek/çift: silme yok 0.520 | algoritma 0.771 | aykırı kırpma (S3) 0.965
+ICC ilk/ikinci yarı: silme yok 0.405 | algoritma 0.631
+                                         Analiz  ICC algoritma  Rastgele medyan  Rastgele %2,5  Rastgele %97,5  Yüzdelik sıra  Tek yönlü p   ΔICC   ΔICC %95 GA Yüzdelik %95 GA
+         Tek/çift — rastgele pencere (birincil)         0.7711           0.4915         0.4152          0.5653          100.0       0.0005 0.2796 0.171 – 0.390    99.9 – 100.0
+        İlk/ikinci yarı — rastgele pencere (S1)         0.6309           0.3392         0.2548          0.4182          100.0       0.0005 0.2916                              
+Tek/çift — aralık sayısı eşleştirmeli blok (S2)         0.7711           0.5001         0.4314          0.5715          100.0       0.0005 0.2709                              
+
+S4 silinen aralık (kişi başı): algoritma medyan 11.0 (ort 11.62); rastgele medyan 14.0 (ort 14.85)
+S4 medyan CV düşüşü (tüm − kalan, kişi başı): algoritma 3.36 puan; rastgele -0.24 puan

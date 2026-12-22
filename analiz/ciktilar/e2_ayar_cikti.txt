@@ -1,0 +1,20 @@
+Eşik z = 3.0
+(a) Bulunan vs beklenen dönüş sayısı: Spearman r = 0.510 (p 3e-12); ortalama mutlak fark = 2.93; ortalama bulunan 6.44, beklenen 4.74
+    Alt çalışmaya göre (bulunan / beklenen ortalama): {'Ga': '8.0/5.0', 'Ju': '5.1/3.7', 'Si': '6.4/5.4'}
+(b) Dönüşler arası süre / (25 m / hız): medyan 0.56, çeyrekler 0.34–0.99
+    Atılan aralık oranı: medyan %15.1; en az kalan aralık 20
+Eşik z = 3.5
+(a) Bulunan vs beklenen dönüş sayısı: Spearman r = 0.524 (p 6.3e-13); ortalama mutlak fark = 2.95; ortalama bulunan 6.12, beklenen 4.74
+    Alt çalışmaya göre (bulunan / beklenen ortalama): {'Ga': '7.7/5.0', 'Ju': '4.8/3.7', 'Si': '6.1/5.4'}
+(b) Dönüşler arası süre / (25 m / hız): medyan 0.56, çeyrekler 0.34–0.97
+    Atılan aralık oranı: medyan %14.2; en az kalan aralık 20
+Eşik z = 4.0
+(a) Bulunan vs beklenen dönüş sayısı: Spearman r = 0.483 (p 5.8e-11); ortalama mutlak fark = 2.42; ortalama bulunan 5.15, beklenen 4.74
+    Alt çalışmaya göre (bulunan / beklenen ortalama): {'Ga': '6.4/5.0', 'Ju': '4.0/3.7', 'Si': '5.2/5.4'}
+(b) Dönüşler arası süre / (25 m / hız): medyan 0.71, çeyrekler 0.39–1.06
+    Atılan aralık oranı: medyan %10.6; en az kalan aralık 24
+Eşik z = 4.5
+(a) Bulunan vs beklenen dönüş sayısı: Spearman r = 0.422 (p 1.8e-08); ortalama mutlak fark = 2.17; ortalama bulunan 4.38, beklenen 4.74
+    Alt çalışmaya göre (bulunan / beklenen ortalama): {'Ga': '5.5/5.0', 'Ju': '3.5/3.7', 'Si': '4.3/5.4'}
+(b) Dönüşler arası süre / (25 m / hız): medyan 0.76, çeyrekler 0.48–1.10
+    Atılan aralık oranı: medyan %8.7; en az kalan aralık 26

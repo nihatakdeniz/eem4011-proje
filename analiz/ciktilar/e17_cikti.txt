@@ -1,0 +1,189 @@
+yazilim   0   1
+Site           
+JHOC     22  44
+VA       12  13
+WearGait en etkili 3 hasta:
+     ID  CV_yol  UPDRS3  Hiz_tam  yazilim  cook
+NLS124  53.919    41.0    0.444        0 1.029
+NLS201  33.957    59.0    0.374        0 0.220
+NLS175   2.263    29.0    1.703        0 0.059
+bolum                          ad  model   n  tahmin      alt     ust      p
+  Ana                         ana     M1 164  1.2828   0.2948  2.2709 0.0113
+  Ana                         ana Siddet  90  0.9820   0.3473  1.6167 0.0028
+    A                         sag     M1 164  0.8806  -0.2138  1.9751 0.1140
+    A                         sag Siddet  90  0.8747   0.0254  1.7240 0.0437
+    A                iki_birlesik     M1 164  1.3416   0.3408  2.3424 0.0089
+    A                iki_birlesik Siddet  90  0.7942   0.0598  1.5287 0.0344
+    A                     iki_ort     M1 164  1.0817   0.1692  1.9943 0.0205
+    A                     iki_ort Siddet  90  0.9284   0.2406  1.6161 0.0087
+    B                     agirlik     M1 164  1.3505   0.3581  2.3429 0.0080
+    B                     agirlik Siddet  90  0.9392   0.2786  1.5998 0.0059
+    B                n_esdegisken     M1 164  1.2797   0.2959  2.2634 0.0111
+    B                n_esdegisken Siddet  90  1.0120   0.3804  1.6435 0.0020
+    B                     en_az75     M1 142  1.5848   0.5590  2.6106 0.0027
+    B                     en_az75 Siddet  81  0.8694   0.2018  1.5369 0.0114
+    B                       ilk60     M1 155  0.7717  -0.4664  2.0098 0.2201
+    B                       ilk60 Siddet  84  0.8703   0.0254  1.7152 0.0437
+    C                yas_cinsiyet     M1 164  1.2548   0.2605  2.2491 0.0137
+    C                yas_cinsiyet Siddet  90  0.8956   0.2650  1.5263 0.0059
+    C                  tani_x_hiz     M1 164 -5.2296 -10.8502  0.3910 0.0680
+    C    tani_x_hiz_ortalamada_PD     M1 164  1.5329   0.5450  2.5208 0.0026
+    C                 updrs_x_hiz Siddet  90  0.2188  -2.6545  3.0920 0.8800
+    D                       motor Siddet  90  1.2889   0.2735  2.3044 0.0135
+    D                  motor_disi Siddet  90  1.6384   0.5076  2.7692 0.0050
+    E            kural_degismeyen     M1 116  0.9137  -0.1179  1.9453 0.0820
+    E            kural_degismeyen Siddet  60  0.9276   0.3710  1.4843 0.0015
+    F                      stride     M0 164  5.1059   2.4809  7.7309 0.0002
+    F                      stride     M1 164  4.4909   1.0844  7.8974 0.0101
+    F                      stride Siddet  90  1.7741  -1.2074  4.7557 0.2401
+    B                      wg_ana     M1 185 -0.0092  -1.1164  1.0980 0.9869
+    B                      wg_ana Siddet  91  1.4610   0.2558  2.6662 0.0181
+    B                  wg_agirlik     M1 185 -0.2523  -2.1654  1.6607 0.7950
+    B                  wg_agirlik Siddet  91  2.2779   0.5080  4.0478 0.0123
+    B                  wg_en_az10     M1 130  0.2434  -1.4611  1.9478 0.7780
+    B                  wg_en_az10 Siddet  63  1.6222   0.3962  2.8482 0.0104
+    G                 yazilim_var Siddet  57 -0.0017  -0.6613  0.6579 0.9959
+    G                 yazilim_yok Siddet  34  3.5588   1.3520  5.7656 0.0025
+    G                   etkilesim Siddet  91 -4.0362  -6.9152 -1.1573 0.0066
+   G2             wg_etkili3_disi Siddet  88  0.5145  -0.1983  1.2273 0.1549
+   G2                      wg_log Siddet  91  0.0959   0.0115  0.1803 0.0264
+   G2               wg_hiz_spline Siddet  91  0.6445  -0.1474  1.4365 0.1093
+   G2 wg_etkili3_disi_yazilim_yok Siddet  31  1.6607   0.1863  3.1352 0.0287
+               anahtar    deger
+      sol_sag_spearman   0.5603
+       kural_Kontrol_n  72.0000
+ kural_Kontrol_degisen  17.0000
+      kural_Kontrol_05  17.0000
+  kural_Kontrol_medyan   5.4416
+ kural_Kontrol_enbuyuk  17.5104
+ kural_Kontrol_enkucuk   2.9329
+            kural_PD_n  92.0000
+      kural_PD_degisen  31.0000
+           kural_PD_05  31.0000
+       kural_PD_medyan   4.9931
+      kural_PD_enbuyuk  44.8402
+      kural_PD_enkucuk  -3.6903
+  kural_fisher_degisen   0.1710
+       kural_fisher_05   0.1710
+       stride_spearman   0.4082
+          stride_cv_PD  13.0347
+           stride_s_PD   1.1319
+     stride_cv_Kontrol   7.7539
+      stride_s_Kontrol   1.1005
+       wg_yaz0_Yas_ort  67.5294
+        wg_yaz0_Yas_sd   7.8092
+   wg_yaz0_Hiz_tam_ort   1.0161
+    wg_yaz0_Hiz_tam_sd   0.2962
+    wg_yaz0_UPDRS3_ort  24.6471
+     wg_yaz0_UPDRS3_sd  11.0560
+    wg_yaz0_CV_yol_ort   8.4001
+     wg_yaz0_CV_yol_sd  10.6807
+        wg_yaz0_HY_ort   2.1719
+         wg_yaz0_HY_sd   0.6793
+     wg_yaz0_n_yol_ort  13.2941
+      wg_yaz0_n_yol_sd   6.8425
+       wg_yaz1_Yas_ort  66.9123
+        wg_yaz1_Yas_sd   8.4119
+   wg_yaz1_Hiz_tam_ort   1.0530
+    wg_yaz1_Hiz_tam_sd   0.2139
+    wg_yaz1_UPDRS3_ort  25.2807
+     wg_yaz1_UPDRS3_sd   9.8810
+    wg_yaz1_CV_yol_ort   5.9543
+     wg_yaz1_CV_yol_sd   4.0305
+        wg_yaz1_HY_ort   2.1579
+         wg_yaz1_HY_sd   0.5682
+     wg_yaz1_n_yol_ort  11.4912
+      wg_yaz1_n_yol_sd   2.8543
+           wg_spearman   0.3003
+         wg_spearman_p   0.0038
+wg_etkili3_yazilim_yok   3.0000
+     wg_etkili3_cv_min   2.2627
+     wg_etkili3_cv_max  53.9186
+               gp_PD_n  92.0000
+         gp_PD_yas_ort  66.1304
+          gp_PD_yas_sd   9.4080
+     gp_PD_yas_gecerli  92.0000
+         gp_PD_hiz_ort   1.0338
+          gp_PD_hiz_sd   0.2068
+     gp_PD_hiz_gecerli  92.0000
+          gp_PD_cv_ort   9.8869
+           gp_PD_cv_sd   3.5064
+      gp_PD_cv_gecerli  92.0000
+           gp_PD_n_ort  96.6739
+            gp_PD_n_sd  20.3654
+       gp_PD_n_gecerli  92.0000
+         gp_PD_sid_ort  19.4222
+          gp_PD_sid_sd   7.6349
+     gp_PD_sid_gecerli  90.0000
+          gp_PD_hy_ort   2.2500
+           gp_PD_hy_sd   0.3356
+      gp_PD_hy_gecerli  92.0000
+       gp_PD_kadin_ort   0.3696
+        gp_PD_kadin_sd   0.4853
+   gp_PD_kadin_gecerli  92.0000
+           gp_PD_n_med 100.0000
+         gp_PD_kadin_n  34.0000
+               gp_CO_n  72.0000
+         gp_CO_yas_ort  63.6806
+          gp_CO_yas_sd   8.6997
+     gp_CO_yas_gecerli  72.0000
+         gp_CO_hiz_ort   1.2388
+          gp_CO_hiz_sd   0.1611
+     gp_CO_hiz_gecerli  72.0000
+          gp_CO_cv_ort   7.8218
+           gp_CO_cv_sd   2.6831
+      gp_CO_cv_gecerli  72.0000
+           gp_CO_n_ort  93.6528
+            gp_CO_n_sd  20.2186
+       gp_CO_n_gecerli  72.0000
+       gp_CO_kadin_ort   0.4444
+        gp_CO_kadin_sd   0.5004
+   gp_CO_kadin_gecerli  72.0000
+           gp_CO_n_med 100.5000
+         gp_CO_kadin_n  32.0000
+              gp_yas_p   0.0862
+              gp_hiz_p   0.0000
+               wg_PD_n 100.0000
+         wg_PD_yas_ort  67.0400
+          wg_PD_yas_sd   8.3035
+     wg_PD_yas_gecerli 100.0000
+         wg_PD_hiz_ort   1.0358
+          wg_PD_hiz_sd   0.2417
+     wg_PD_hiz_gecerli 100.0000
+          wg_PD_cv_ort   6.6339
+           wg_PD_cv_sd   7.0194
+      wg_PD_cv_gecerli 100.0000
+           wg_PD_n_ort  12.1700
+            wg_PD_n_sd   4.6560
+       wg_PD_n_gecerli 100.0000
+         wg_PD_sid_ort  25.0440
+          wg_PD_sid_sd  10.2793
+     wg_PD_sid_gecerli  91.0000
+          wg_PD_hy_ort   2.1526
+           wg_PD_hy_sd   0.6017
+      wg_PD_hy_gecerli  95.0000
+       wg_PD_kadin_ort   0.3500
+        wg_PD_kadin_sd   0.4794
+   wg_PD_kadin_gecerli 100.0000
+           wg_PD_n_med  11.0000
+         wg_PD_kadin_n  35.0000
+               wg_CO_n  85.0000
+         wg_CO_yas_ort  74.1412
+          wg_CO_yas_sd   9.2301
+     wg_CO_yas_gecerli  85.0000
+         wg_CO_hiz_ort   1.0328
+          wg_CO_hiz_sd   0.2605
+     wg_CO_hiz_gecerli  85.0000
+          wg_CO_cv_ort   5.6378
+           wg_CO_cv_sd   3.1441
+      wg_CO_cv_gecerli  85.0000
+           wg_CO_n_ort  12.3647
+            wg_CO_n_sd   4.3612
+       wg_CO_n_gecerli  85.0000
+       wg_CO_kadin_ort   0.5529
+        wg_CO_kadin_sd   0.5001
+   wg_CO_kadin_gecerli  85.0000
+           wg_CO_n_med  11.0000
+         wg_CO_kadin_n  47.0000
+              wg_yas_p   0.0000
+              wg_hiz_p   0.9375

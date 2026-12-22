@@ -1,0 +1,6 @@
+1) statsmodels DL birleşik (CV_ana M1): 1.255 [0.317 2.194] | I² % 4.5 (benim: 1,26 [0,32; 2,19], I² %5)
+2) Ağırlıklı ortalama hız PD 1.1573 / kontrol 1.1573 (ağırlıksız 1.034 / 1.239)
+   Ga oranı ağırlıklı PD 0.2605 / kontrol 0.2605
+   Ju oranı ağırlıklı PD 0.3170 / kontrol 0.3170
+   Si oranı ağırlıklı PD 0.4225 / kontrol 0.4225
+3) Uyarılar: []

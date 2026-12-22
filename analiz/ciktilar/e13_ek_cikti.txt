@@ -1,0 +1,23 @@
+Yürüme yolu sol tek destek aralığı / kişi (SelfPace): medyan 11.0 ; çeyrekler [9.0, 14.0]
+       CV_yol  CV_yol_eslesen  CV_tabanlik_eslesen
+count  185.00          167.00               167.00
+mean     6.18            6.04                 9.23
+std      5.59            4.68                 6.67
+min      1.31            1.31                 2.08
+25%      3.53            3.67                 4.91
+50%      4.75            4.79                 7.21
+75%      6.77            6.87                11.22
+max     53.92           37.13                42.52
+Aynı adımlarda tabanlık CV − yol CV: medyan 1.54 ; Spearman 0.587
+CV_yol ~ PD + C(Site)                    PD: 1.754 [0.385; 3.122] p=0.0123 n=185
+CV_yol ~ PD + Hiz + C(Site)              PD: 0.065 [-1.146; 1.277] p=0.915 n=129
+CV_yol ~ PD + Hiz + Yas + C(Site)        PD: 0.067 [-1.145; 1.278] p=0.914 n=129
+CV_yol ~ U3_10 + Hiz + C(Site)           U3_10: -0.002 [-0.661; 0.658] p=0.996 n=57
+CV_yol ~ U3_10 + C(Site)                 U3_10: 2.670 [0.461; 4.880] p=0.0184 n=91
+Grup ortalaması CV_yol: {0: 5.64, 1: 6.63}
+
+Aynı alt örneklemde (hızı olanlar) hız ayarsız — kayıp mı, ayar mı?
+CV_yol ~ PD + C(Site)                    PD: 1.439 [-0.490; 3.369] p=0.142 n=129
+CV_yol ~ U3_10 + C(Site)                 U3_10: 0.433 [-0.515; 1.381] p=0.364 n=57
+PD'de hız–UPDRS3 Spearman: -0.142 n 57
+Hızı olan/olmayan PD UPDRS3 ort.: {False: 24.6, True: 25.3}

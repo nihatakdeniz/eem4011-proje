@@ -1,0 +1,24 @@
+Örneklem: {'PD': 92, 'Kontrol': 72} | alt çalışma: {'Si': 64, 'Ju': 54, 'Ga': 46}
+Ortalama hız: {'Kontrol': 1.239, 'PD': 1.034}
+
+== Ana CV
+  M0 PD farkı [HC3 %95 GA]: 1.980 [1.075, 2.886]
+  M0 p: 2.7e-05
+  M1 PD farkı [HC3 %95 GA]: 1.283 [0.295, 2.271]
+  M1 p: 0.011
+  M1 bootstrap %95 GA: [0.332, 2.238]
+  M1−M0: -0.698
+  M1−M0 bootstrap %95 GA: [-1.407, -0.019]
+  Hız katsayısı (M1): -3.446 (p 0.029)
+
+== Dönüş ayıklamalı CV
+  M0 PD farkı [HC3 %95 GA]: 1.547 [0.867, 2.228]
+  M0 p: 1.3e-05
+  M1 PD farkı [HC3 %95 GA]: 0.387 [-0.174, 0.949]
+  M1 p: 0.17
+  M1 bootstrap %95 GA: [-0.174, 0.944]
+  M1−M0: -1.160
+  M1−M0 bootstrap %95 GA: [-1.889, -0.506]
+  Hız katsayısı (M1): -5.729 (p 0.00019)
+
+Duyarlılık — PD × hız etkileşimi (Ana CV): -5.230, p = 0.068

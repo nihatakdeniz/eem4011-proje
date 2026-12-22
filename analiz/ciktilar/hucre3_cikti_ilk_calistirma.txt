@@ -1,0 +1,19 @@
+Kişi sayısı: {'PD': 92, 'Kontrol': 72}
+
+Aralık sayısı (ana yöntem): en az 33 | medyan 101 | en çok 165
+30'dan az aralığı olan kişiler: []
+
+Grup ortalamaları (CV %):
+Grup               Kontrol     PD
+CV_ana                9.60  12.45
+CV_eski              15.97  20.27
+CV_50N                7.15  10.40
+CV_donus_ayikli       3.58   5.72
+CV_sag_tek_destek     9.27  11.54
+
+Alt çalışmaya göre ana CV ortalaması:
+Grup   Kontrol     PD
+Study                
+Ga       11.45  13.55
+Ju       10.80  14.03
+Si        7.42  10.25

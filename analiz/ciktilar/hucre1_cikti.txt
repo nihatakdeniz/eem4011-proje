@@ -1,0 +1,37 @@
+
+Speed_01 dolu / toplam:
+Grup  Kontrol     PD
+Study               
+Ga      18/18  28/29
+Ju      26/26  29/29
+Si      29/29  35/35
+
+UPDRS dolu / toplam:
+Grup  Kontrol     PD
+Study               
+Ga      18/18  29/29
+Ju      26/26  29/29
+Si       0/29  33/35
+
+HoehnYahr dolu / toplam:
+Grup  Kontrol     PD
+Study               
+Ga      18/18  29/29
+Ju       0/26  29/29
+Si       0/29  35/35
+
+Hızı dolu kişi: {'PD': 92, 'Kontrol': 73}
+Patoz aralığında (1,0-1,3 m/s):
+Patoz_araliginda  False  True 
+Grup                          
+Kontrol              31     42
+PD                   38     54
+
+_01 dosyası bulunamayan kişiler: ['Juc010']
+
+--- Ek kontrol (23 Ekim 2026) ---
+Juc010: demografide var (Ju, Kontrol, Speed_01 = 1.375) ama veri tabanında
+JuCo10 adına hiçbir kayıt dosyası yok (JuCo09'dan JuCo11'e atlıyor; S3 listesi kontrol edildi).
+Sonuç: Sinyali olan analiz örneklemi = 92 PD + 72 kontrol = 164 kişi.
+Juc010 hızı 1,0-1,3 aralığı dışında olduğundan Patoz aralığındaki kontrol sayısı (42) değişmez.
+Çalıştırma: yerel Python 3.12, pandas 3.1.0 (Colab yerine; kod Colab hücresiyle birebir aynı).

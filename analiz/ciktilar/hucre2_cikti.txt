@@ -1,0 +1,8 @@
+GaPt04 — sol tek destek süresi
+  Eski yöntem (filtre yok, baştan atma yok): 94 aralık, ortalama 0.360 s, CV %15.85
+  Patoz ön işlemesi (20 N + 15 Hz + ilk 5 s): 89 aralık, ortalama 0.368 s, CV %11.55
+  En kısa / en uzun aralık (Patoz): 0.200 s / 0.480 s
+Grafik: sekil3_olay_kontrolu.png
+
+Çalıştırma: yerel Python + Colab Pro (23 Ekim 2026, not defteri Drive'da "Untitled2.ipynb").
+Colab çıktısında 94 / 89 aralık ve 0.200 / 0.480 s değerleri ekrandan okunarak yerel çıktıyla aynı olduğu doğrulandı.

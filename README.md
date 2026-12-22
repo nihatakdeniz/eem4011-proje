@@ -1,8 +1,10 @@
-# Parkinson Hastalığında Tek Destek Süresi Değişkenliği: Yürüme Hızı, Hız Eşleştirmesinin Seçim Yanlılığı ve Hastalık Şiddeti
+# Parkinson Hastalığında Tek Destek Süresi Değişkenliği: Yürüme Hızı, Hız Eşleştirmesi ve Hastalık Şiddeti
 
-EEM4011 Biyomedikal Uygulamalarında Programlama dersi projesi · Nihat Akdeniz · Ekim 2026
+EEM4011 Biyomedikal Uygulamalarında Programlama dersi projesi · Nihat Akdeniz · Ekim–Aralık 2026
 
-Bu depoda yalnız kod, çıktılı analiz defteri, şekiller ve özet tablolar vardır. **Ham veri yoktur.** Kod veriyi çalışırken PhysioNet'ten belleğe okur.
+Bu depoda yalnız kod, çıktılı analiz defteri, şekiller ve özet tablolar vardır. **Ham veri yoktur.** Kod GaitPDB verisini çalışırken PhysioNet'ten belleğe okur; WearGait-PD verisi Synapse'ten ayrıca indirilmelidir.
+
+**English summary.** Code, analysis plans, saved outputs and summary tables for a study of single-support time variability, walking speed and disease severity in Parkinson's disease. Main data: PhysioNet GaitPDB (164 participants); independent data: WearGait-PD (Synapse syn52540892). No raw data are stored here. The primary models were designated in the code but not in a plan registered beforehand; plans for the additional analyses (`analiz/*PLANI.md`) were written after the primary results were known and before those analyses were run. Comments and logs are in Turkish.
 
 ## Soru
 
@@ -26,10 +28,11 @@ Analiz örneklemi: 164 kişi (92 Parkinson, 72 kontrol; üç kohort: Ga, Ju, Si)
 - **Ön işleme (Patoz 2023):** sağ ayak toplam kuvvetinde 20 N altı sıfırlanır; 15 Hz 4. derece Butterworth (filtfilt); ilk 5 s atılır; basış ve parmak kalkışı 20 N eşikle bulunur; 0,10 s'den kısa temas ya da uçuş gürültü sayılır.
 - **Ölçü:** sol tek destek süresi = sağ parmak kalkışından sonraki sağ basışa kadar geçen süre. Kişi başına CV = 100 × SS / ortalama.
   - `CV_ana` (birincil): dönüşler dahil.
-  - `CV_cop` (ikincil): basınç merkezi tabanlı, fiziksel ölçütlerle doğrulanmış dönüş tespitiyle dönüşler ayıklanmış.
+  - `CV_cop` (ikincil): basınç merkezi tabanlı, kural tabanlı dönüş tespitiyle dönüşler ayıklanmış. **Keşifsel:** video referansına göre doğrulanmadı.
 - **Modeller:** `CV ~ PD + kohort` ve `CV ~ PD + hız + kohort`; şiddet: `CV ~ UPDRS/10 + hız + kohort`. En küçük kareler, HC3 dayanıklı standart hata. Bootstrap'ta birim kişidir (2000 tekrar, tohum 4011).
 - **Ek analizler:** güvenilirlik (ICC), aracılık, örtüşme ağırlıklandırması, kohort bazında birleştirme (DerSimonian-Laird), spline, Holm düzeltmesi, 11 olay eşiğinde duyarlılık.
-- Analiz planı sonuçlardan önce git ile zaman damgalı kaydedildi (`analiz/EK_ANALIZ_PLANI.md`, `analiz/E11_ESIK_DUYARLILIGI_PLANI.md`). Her sonuç `analiz/DOGRULAMA_GUNLUGU.md` dosyasında ikinci bir yoldan doğrulandı.
+- **Plan sırası:** Birincil modeller kodda önceden işaretlendi, ama önceden kaydedilmiş bir plana dayanmıyor. Ek analizlerin planları (`analiz/*PLANI.md`) birincil sonuçlar bilinirken, o analizler çalıştırılmadan önce yerel git deposuna kaydedildi. Bu, herkese açık bir ön kayıt değildir. (Bu dosyanın önceki sürümünde "analiz planı sonuçlardan önce kaydedildi" yazıyordu; doğru değildi, düzeltildi.)
+- Sonuçların kontrolleri `analiz/DOGRULAMA_GUNLUGU.md` dosyasında; makaledeki sayıların bağımsız yeniden hesabı `makale/sayi_denetimi/` klasöründe.
 
 ## Ana sonuçlar
 
@@ -37,13 +40,25 @@ CV yüzde puanı; köşeli parantez HC3 %95 güven aralığı.
 
 | Bulgu | Sonuç |
 |---|---|
-| Dönüş ayıklama ölçüm güvenilirliğini artırdı | ICC 0,52 → 0,77 |
+| Dönüş ayıklama kayıt içi (tek/çift) güvenilirliği artırdı; ama en aykırı aralıkları kırpmak daha çok artırıyor (0,97), yani bu dönüş tespitinin doğrulandığını göstermez | ICC 0,52 → 0,77 |
 | Hız eşleştirmeli örneklem (54 hasta, 42 kontrol), dönüş ayıklamalı CV farkı | 1,28; p = 0,007 |
 | Eşleştirmenin dışarıda bıraktığı 38 hasta | Daha yaşlı (70,3'e karşı 63,2 yıl; p = 0,0002); yaş ve kohort ayarlı UPDRS +6,0 (p = 0,023); CV'leri daha yüksek |
-| Tüm örneklem, hız ayarsız → hız ayarlı fark (`CV_ana`) | 1,98 [1,08; 2,89] → 1,28 [0,30; 2,27], p = 0,011 |
+| Tüm örneklem, hız ayarsız → hız ayarlı fark (`CV_ana`) | 1,98 [1,08; 2,89] → 1,28 [0,29; 2,27], p = 0,011 |
 | Aynısı, `CV_cop` | 1,95 → 0,86 [0,04; 1,68], p = 0,041 |
 | **Şiddet: 10 UPDRS puanı başına, hız ve kohort ayarlı (`CV_ana`, n = 90)** | **0,98 [0,35; 1,62], p = 0,003** |
 | Olay eşiği duyarlılığı (11 eşik) | Hız ayarlı fark 11 eşiğin 11'inde 0'dan büyük (1,24–1,90). Şiddet eğimi her eşikte pozitif (0,52–1,02), ama GA yalnız 5 eşikte 0'ı dışarıda bırakıyor → şiddet ilişkisinin kesinliği eşiğe bağlı |
+
+## Aralık 2026 ek analizleri (hepsi sonradan eklendi)
+
+| Analiz | Sonuç |
+|---|---|
+| E12, E18: alternatif olay kuralları ve 20 N altı sıfırlama olmadan eşik taraması | Tahminlerin hepsi pozitif; şiddet güven aralığı 11 eşiğin yine 5'inde 0'ı dışarıda bırakıyor |
+| E13–E14: bağımsız veri (WearGait-PD, 100 hasta + 85 kontrol) | Şiddet eğimi 1,46 [0,26; 2,67], p = 0,018; hız ayarlı hasta–kontrol farkı **yok** (−0,01) |
+| E17: aynı ilişkinin dayanıklılığı | En etkili 3 hasta çıkınca 0,51 [−0,20; 1,23] → bağımsız veri yalnız **kısmi destek** veriyor |
+| E17: GaitPDB'de sağ ayak | Şiddet 0,87 (p = 0,044); hasta–kontrol farkı belirsiz 0,88 [−0,21; 1,98] |
+| E15–E16, E18: dönüş ayıklamanın video ile karşılaştırması | Önceden belirlenen uyum ölçütü sağlanmadı; ölçü keşifsel |
+
+WearGait-PD: Anderson ve ark., *Scientific Data* 2026, doi:10.1038/s41597-026-06806-2; Synapse syn52540892 (CC BY 4.0).
 
 Bulgular kesitseldir; tanı ya da neden-sonuç amacı taşımaz.
 
@@ -62,9 +77,10 @@ Defter boş bir klasörde baştan çalıştırıldı: 17 kod hücresi hatasız �
 |---|---|
 | `eem4011_parkinson_analiz.ipynb` | Çıktılı analiz defteri (tüm adımlar, açıklamalar, şekiller) |
 | `ortak.py`, `e2b_donus_tespiti_v2.py` | Defterin kullandığı ortak fonksiyonlar ve dönüş tespiti |
-| `analiz/` | Adım adım analiz betikleri, önceden kayıtlı analiz planları, doğrulama günlüğü |
-| `sekiller/` | Şekil 1, 3–8 (katılımcı akışı, olay kontrolü, eşleştirme ile hız ayarı, seçim yanlılığı, CV–UPDRS, dönüş tespiti, eşik duyarlılığı) |
+| `analiz/` | Adım adım analiz betikleri, ek analizlerin planları, doğrulama günlüğü; `analiz/ciktilar/` kayıtlı çıktılar |
+| `sekiller/` | Şekil 1, 3–8 (katılımcı akışı, olay kontrolü, eşleştirme ile hız ayarı, eşleştirmenin dışarıda bıraktığı hastalar, CV–UPDRS, dönüş tespiti, eşik duyarlılığı); `sekiller/makale/` makaledeki şekiller |
 | `tablolar/` | Özet sonuç tabloları (CSV) |
+| `makale/` | İddia tablosu, tablo ve şekil üreten betikler, sayı denetimi |
 | `eski_asama2/` | **Geçersiz** ilk analiz (Aşama 2) — aşağıya bakın |
 
 ## Eski Aşama 2 sonucu hakkında

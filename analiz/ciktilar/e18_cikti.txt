@@ -1,0 +1,144 @@
+A — 20 N altı sıfırlama YOK (GaitPDB)
+  10N M1                                                       1.09 [ -0.20;   2.38] p=0.0968 n=164
+  10N siddet                                                   0.85 [ -0.06;   1.75] p=0.0656 n=90
+     medyan aralık 99, en az 31, CV PD 10.91 K 9.49
+  15N M1                                                       1.57 [  0.39;   2.75] p=0.00931 n=164
+  15N siddet                                                   0.87 [  0.04;   1.71] p=0.0404 n=90
+     medyan aralık 100, en az 32, CV PD 10.57 K 8.50
+  20N M1                                                       1.65 [  0.61;   2.69] p=0.00207 n=164
+  20N siddet                                                   0.94 [  0.25;   1.62] p=0.00775 n=90
+     medyan aralık 100, en az 32, CV PD 10.20 K 7.94
+  30N M1                                                       1.31 [  0.38;   2.23] p=0.00617 n=164
+  30N siddet                                                   0.79 [  0.16;   1.41] p=0.014 n=90
+     medyan aralık 101, en az 33, CV PD 9.49 K 7.51
+  40N M1                                                       1.66 [  0.66;   2.66] p=0.00123 n=164
+  40N siddet                                                   0.55 [ -0.17;   1.27] p=0.134 n=90
+     medyan aralık 101, en az 33, CV PD 9.44 K 7.26
+  50N M1                                                       1.86 [  0.85;   2.87] p=0.000382 n=164
+  50N siddet                                                   0.54 [ -0.18;   1.26] p=0.138 n=90
+     medyan aralık 101, en az 33, CV PD 9.33 K 6.92
+  75N M1                                                       1.79 [  0.78;   2.79] p=0.000566 n=164
+  75N siddet                                                   0.53 [ -0.21;   1.26] p=0.159 n=90
+     medyan aralık 101, en az 33, CV PD 8.84 K 6.45
+  100N M1                                                      1.77 [  0.74;   2.79] p=0.000841 n=164
+  100N siddet                                                  0.76 [  0.00;   1.52] p=0.0495 n=90
+     medyan aralık 101, en az 33, CV PD 8.73 K 6.30
+  %2.5VA M1                                                    1.52 [  0.34;   2.69] p=0.0119 n=161
+  %2.5VA siddet                                                0.88 [  0.15;   1.60] p=0.0186 n=88
+     medyan aralık 100, en az 32, CV PD 10.23 K 8.23
+  %5VA M1                                                      1.69 [  0.70;   2.67] p=0.000896 n=161
+  %5VA siddet                                                  0.53 [ -0.18;   1.25] p=0.143 n=88
+     medyan aralık 101, en az 33, CV PD 9.46 K 7.39
+  %10VA M1                                                     1.91 [  0.87;   2.94] p=0.000376 n=161
+  %10VA siddet                                                 0.52 [ -0.23;   1.28] p=0.174 n=88
+     medyan aralık 101, en az 33, CV PD 8.89 K 6.51
+  → esik: M1 GA>0: 10/11; şiddet GA>0: 5/11
+  Y0_20N M1                                                    1.65 [  0.61;   2.69] p=0.00207 n=164
+  Y0_20N siddet                                                0.94 [  0.25;   1.62] p=0.00775 n=90
+     medyan aralık 100, en az 32, CV PD 10.20 K 7.94
+  Y1_egim M1                                                   0.67 [ -0.23;   1.57] p=0.142 n=164
+  Y1_egim siddet                                               0.54 [ -0.02;   1.10] p=0.0581 n=90
+     medyan aralık 99, en az 30, CV PD 6.76 K 5.66
+  Y2_taban M1                                                  2.40 [ -2.00;   6.80] p=0.284 n=164
+  Y2_taban siddet                                              1.13 [ -1.27;   3.54] p=0.352 n=90
+     medyan aralık 99, en az 30, CV PD 23.70 K 20.08
+  Y3_tepe10 M1                                                 4.91 [  1.98;   7.84] p=0.00115 n=164
+  Y3_tepe10 siddet                                             1.93 [ -0.02;   3.88] p=0.0528 n=90
+     medyan aralık 99, en az 30, CV PD 13.20 K 8.20
+  → yontem: M1 GA>0: 2/4; şiddet GA>0: 1/4
+
+C1 — Pencere dışı − içi PD CV farkı
+  CV_ana dis-ic ayarsiz                                        1.77 [  0.27;   3.26] p=0.021 n=92
+  CV_cop dis-ic ayarsiz                                        2.38 [  0.89;   3.86] p=0.00203 n=92
+  CV_ana dis-ic kohort                                         1.20 [ -0.26;   2.66] p=0.106 n=92
+  CV_cop dis-ic kohort                                         2.07 [  0.57;   3.57] p=0.00749 n=92
+  CV_ana dis-ic kohort+yas                                     1.36 [ -0.12;   2.84] p=0.0702 n=92
+  CV_cop dis-ic kohort+yas                                     2.25 [  0.73;   3.76] p=0.00417 n=92
+  CV_ana dis-ic kohort+hiz                                    -0.37 [ -1.97;   1.23] p=0.65 n=92
+  CV_cop dis-ic kohort+hiz                                    -0.39 [ -1.68;   0.90] p=0.547 n=92
+  UPDRS dis-ic kohort+yas                                      6.03 [  0.84;  11.22] p=0.0232 n=90
+  UPDRS'i olan dış/iç: 37 53
+
+C3 — Planlanan üçlü Holm (motor UPDRS, H&Y, dönüş ayıklamalı CV)
+  motor (Holm p=0.0404)                                        1.29 [  0.27;   2.30] p=0.0135 n=90
+  HY (Holm p=0.1123)                                           2.20 [ -0.53;   4.94] p=0.112 n=92
+  cop (Holm p=0.0547)                                          0.69 [  0.08;   1.30] p=0.0274 n=90
+
+C5 — İlk dönüş ayıklama ölçüsü (3-MAD)
+  CV_donus_ayikli M0                                           1.55 [  0.87;   2.23] p=1.35e-05 n=164
+  CV_donus_ayikli M1                                           0.39 [ -0.17;   0.95] p=0.174 n=164
+  CV_donus_ayikli siddet                                       0.38 [ -0.06;   0.82] p=0.0869 n=90
+
+C6 — PD × hız etkileşimi
+  PD x hiz                                                    -5.23 [-10.85;   0.39] p=0.068 n=164
+  PD farki 0.8 m/s                                             3.23 [  1.05;   5.40] p=0.00387 n=164
+  PD farki 1.0 m/s                                             2.18 [  0.90;   3.46] p=0.000924 n=164
+  PD farki 1.2 m/s                                             1.13 [  0.11;   2.16] p=0.0308 n=164
+  < 1.0 m/s: PD 34, kontrol 5
+  < 0.8 m/s: PD 12, kontrol 0
+
+C4 — Dönüş sayısı uyumu
+  beklenen yuvarlanmamış: ±1 içinde %64.6; kohort: {'Ga': 65.2, 'Ju': 38.9, 'Si': 85.9}
+  beklenen aşağı yuvarlanmış: ±1 içinde %92.1; kohort: {'Ga': 78.3, 'Ju': 98.1, 'Si': 96.9}
+  beklenen en yakına yuvarlanmış: ±1 içinde %91.5; kohort: {'Ga': 80.4, 'Ju': 100.0, 'Si': 92.2}
+
+B — WearGait-PD dönüş doğrulaması, herkes için ölçülmüş hız (Hiz_tam)
+Görev                   SelfPace
+Kayıt                        174
+Hızsız çıkan                   0
+Yazılım hızı olmayan          55
+Duyarlılık              0.736659
+Özgüllük                0.707019
+Kappa                   0.307151
+Bulunan ort             3.247126
+Video ort               3.402299
+Spearman sayı           -0.12711
+Video sayı min                 3
+Video sayı max                 4
+n CV                         162
+ICC                      0.87292
+ICC alt                 0.806925
+ICC üst                 0.913924
+Yanlılık               -0.527414
+Y alt                  -1.106596
+Y üst                   0.019505
+UyS alt                -7.968916
+UyS üst                 6.914089
+dOMF alt               -2.194155
+dOMF üst               -0.879662
+Ölçüt karşılandı            True 
+
+Görev                   SelfPace_matTURN
+Kayıt                                173
+Hızsız çıkan                           0
+Yazılım hızı olmayan                  54
+Duyarlılık                      0.702818
+Özgüllük                        0.580403
+Kappa                           0.243355
+Bulunan ort                     3.751445
+Video ort                       4.433526
+Spearman sayı                   0.111301
+Video sayı min                         4
+Video sayı max                         7
+n CV                                  90
+ICC                               0.8555
+ICC alt                         0.748704
+ICC üst                         0.915836
+Yanlılık                        2.153391
+Y alt                           1.448947
+Y üst                           2.954583
+UyS alt                        -5.360594
+UyS üst                         9.667377
+dOMF alt                       -4.424296
+dOMF üst                       -2.647489
+Ölçüt karşılandı                   False 
+
+Denetim: yazılım hızı olanlarda CV_alg farkı en çok 0.0 n 238
+
+C2 — WearGait şiddet eğimi, tek tek çıkarma
+  hepsi                                                        1.46 [  0.26;   2.67] p=0.0181 n=91
+  NLS124 çıkınca                                               1.10 [ -0.12;   2.33] p=0.0775 n=90
+  NLS201 çıkınca                                               1.10 [ -0.16;   2.36] p=0.0874 n=90
+  NLS175 çıkınca                                               1.36 [  0.22;   2.51] p=0.0199 n=90
+  ilk iki çıkınca (NLS124, NLS201)                             0.57 [ -0.15;   1.29] p=0.122 n=89
+  tek tek çıkarma aralığı 1.10–1.57; GA'sı sıfırı içeren 2/91

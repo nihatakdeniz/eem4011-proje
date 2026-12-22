@@ -1,0 +1,30 @@
+Tepe eşiği = 2.0
+(a) Bulunan vs beklenen: Spearman r = 0.431 (p 8.3e-09); ort. mutlak fark 1.89; ort. bulunan 3.03 / beklenen 4.74
+    Alt çalışmaya göre: {'Ga': '4.4/5.0', 'Ju': '2.5/3.7', 'Si': '2.5/5.4'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '3.3/5.1', 'PD': '2.8/4.5'}
+(b) Dönüşler arası / (25 m / hız): medyan 1.13, çeyrekler 1.07–1.47
+    Atılan aralık: medyan %10.8; en az kalan 29
+Tepe eşiği = 2.5
+(a) Bulunan vs beklenen: Spearman r = 0.300 (p 9.6e-05); ort. mutlak fark 2.29; ort. bulunan 2.57 / beklenen 4.74
+    Alt çalışmaya göre: {'Ga': '3.8/5.0', 'Ju': '2.2/3.7', 'Si': '2.0/5.4'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '2.7/5.1', 'PD': '2.5/4.5'}
+(b) Dönüşler arası / (25 m / hız): medyan 1.13, çeyrekler 1.07–1.50
+    Atılan aralık: medyan %10.0; en az kalan 29
+Tepe eşiği = 3.0
+(a) Bulunan vs beklenen: Spearman r = 0.169 (p 0.031); ort. mutlak fark 2.63; ort. bulunan 2.19 / beklenen 4.74
+    Alt çalışmaya göre: {'Ga': '3.5/5.0', 'Ju': '1.9/3.7', 'Si': '1.5/5.4'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '2.2/5.1', 'PD': '2.2/4.5'}
+(b) Dönüşler arası / (25 m / hız): medyan 1.13, çeyrekler 1.07–1.55
+    Atılan aralık: medyan %8.6; en az kalan 29
+Tepe eşiği = 3.5
+(a) Bulunan vs beklenen: Spearman r = 0.142 (p 0.07); ort. mutlak fark 2.87; ort. bulunan 1.93 / beklenen 4.74
+    Alt çalışmaya göre: {'Ga': '3.2/5.0', 'Ju': '1.7/3.7', 'Si': '1.2/5.4'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '2.0/5.1', 'PD': '1.9/4.5'}
+(b) Dönüşler arası / (25 m / hız): medyan 1.14, çeyrekler 1.06–1.60
+    Atılan aralık: medyan %7.5; en az kalan 29
+Tepe eşiği = 4.0
+(a) Bulunan vs beklenen: Spearman r = 0.076 (p 0.34); ort. mutlak fark 3.09; ort. bulunan 1.69 / beklenen 4.74
+    Alt çalışmaya göre: {'Ga': '2.9/5.0', 'Ju': '1.5/3.7', 'Si': '1.0/5.4'}
+    Grup bazında bulunan/beklenen: {'Kontrol': '1.7/5.1', 'PD': '1.7/4.5'}
+(b) Dönüşler arası / (25 m / hız): medyan 1.12, çeyrekler 1.06–1.73
+    Atılan aralık: medyan %6.0; en az kalan 29

@@ -1,0 +1,17 @@
+Ölçü,Hız,Model,tahmin,alt,ust,p,n,boot_alt,boot_ust
+CV_yol,Hiz_tam,PD–kontrol,-0.0092,-1.11642,1.09803,0.98694,185,-1.22963,1.05974
+CV_yol,Hiz_tam,PD–kontrol + yaş,-0.03056,-1.16286,1.10175,0.95759,185,,
+CV_yol,Hiz_tam,Şiddet,1.461,0.25581,2.66618,0.01808,91,0.2654,2.49939
+CV_yol,Hiz_tam,Şiddet + yaş,1.40658,0.16799,2.64518,0.02651,91,,
+CV_yol,Hiz_ham,PD–kontrol,-0.01781,-1.12879,1.09317,0.9748,185,,
+CV_yol,Hiz_ham,PD–kontrol + yaş,-0.04215,-1.17986,1.09557,0.94181,185,,
+CV_yol,Hiz_ham,Şiddet,1.41391,0.20362,2.62419,0.02257,91,,
+CV_yol,Hiz_ham,Şiddet + yaş,1.3436,0.10211,2.58508,0.03425,91,,
+CV_ana,Hiz_tam,PD–kontrol,2.65783,-1.41676,6.73242,0.19961,173,,
+CV_ana,Hiz_tam,PD–kontrol + yaş,2.74052,-1.3923,6.87334,0.19228,173,,
+CV_ana,Hiz_tam,Şiddet,1.80493,-0.06385,3.67371,0.05816,85,,
+CV_ana,Hiz_tam,Şiddet + yaş,1.80595,-0.07663,3.68854,0.05984,85,,
+CV_ana,Hiz_ham,PD–kontrol,2.64632,-1.42096,6.71361,0.20074,173,,
+CV_ana,Hiz_ham,PD–kontrol + yaş,2.72986,-1.39587,6.85558,0.19324,173,,
+CV_ana,Hiz_ham,Şiddet,1.78834,-0.10906,3.68575,0.06435,85,,
+CV_ana,Hiz_ham,Şiddet + yaş,1.79001,-0.11596,3.69597,0.06528,85,,

@@ -1,0 +1,10 @@
+1) Patoz kontrolü — aralıktaki PD'de UPDRS–hız Pearson r = 0.356, p = 0.00888 (Patoz: r = 0,36, p = 0,009)
+2) Birincil model elle: UPDRS10 katsayısı = 0.982 (kütüphane 0,982)
+3) Birincil + yaş: UPDRS10 = 0.956 [0.323, 1.588], p = 0.00349; yaş = -0.047 (p 0.392)
+4) Hücre 5 M1 + yaş (CV_ana): PD = 1.273 [0.28, 2.267], p = 0.0123; yaş p = 0.583
+4) Hücre 5 M1 + yaş (CV_donus_ayikli): PD = 0.372 [-0.191, 0.934], p = 0.194; yaş p = 0.273
+   Yaş ortalaması: PD 66.1 | kontrol 63.7
+5) Birini çıkar (n=90): UPDRS10 katsayısı en az 0.830, en çok 1.115
+   En etkili 3 kişi (Cook): ['JuPt13', 'SiPt05', 'JuPt18']
+   Onlar çıkarılınca: 0.756, p = 0.00472
+6) Sıra tabanlı kontrol: hız+çalışma artıkları ile UPDRS Spearman r = 0.272, p = 0.00961

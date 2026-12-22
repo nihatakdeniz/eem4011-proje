@@ -1,0 +1,129 @@
+
+=== SelfPace — referans CV_vid (n = 162; <10 aralık nedeniyle çıkan 12) ===
+                               Karşılaştırma   n   ICC  ICC alt  ICC üst  Yanlılık  Yanlılık alt  Yanlılık üst  UyS alt  UyS üst  Orantılı yanlılık eğimi  Orantılı p   OMF  OMF alt  OMF üst  Medyan fark     Ç1    Ç3     %5    %95  |fark|≤1 (%)  |fark|≤2 (%)                                                               En büyük 5
+                         algoritma vs CV_vid 162 0.872    0.804    0.915    -0.591        -1.144        -0.046   -7.936    6.755                   -0.012       0.767 2.661    2.259    3.093       -0.358 -2.302 1.233 -6.694  5.894        33.951        54.938 NLS201 -17.88; NLS172 -11.75; NLS186 -10.94; NLS002 +10.10; WHC012 -8.77
+                      ayıklama yok vs CV_vid 162 0.756    0.657    0.824     4.040         3.494         4.639   -3.373   11.452                   -0.041       0.331 4.250    3.743    4.809        3.491  0.996 6.478 -0.673 10.765        22.840        32.099 NLS002 +16.91; NLS198 +14.77; HC129 +13.62; WPD006 +13.25; NLS033 +11.93
+alg ∪ video (kaçanlar düzeltilmiş) vs CV_vid 157 0.879    0.808    0.929    -1.692        -2.204        -1.194   -8.093    4.709                   -0.020       0.582 2.310    1.894    2.769       -0.819 -2.697 0.252 -7.837  1.728        41.401        62.420  NLS201 -17.86; NLS164 -17.79; NLS186 -10.94; NLS173 -9.06; NLS163 -9.05
+alg ∩ video (fazlalar düzeltilmiş) vs CV_vid 162 0.971    0.955    0.982     0.711         0.462         0.978   -2.593    4.015                    0.014       0.432 0.944    0.715    1.198        0.000  0.000 0.759 -0.616  4.779        74.691        81.481     NLS002 +8.02; NLS198 +5.97; NLS194 +5.78; NLS146 +5.46; NLS175 +5.40
+Görev                                    SelfPace
+Referans                                   CV_vid
+n                                             162
+ΔOMF (alg − yok)                        -1.589362
+ΔOMF alt                                -2.260763
+ΔOMF üst                                -0.920866
+Rastgele OMF medyan                      5.352421
+Rastgele OMF %2,5                        4.862939
+Rastgele OMF %97,5                       5.884777
+Alg OMF rastgele yüzdelik (küçük iyi)         0.0
+Rastgele ICC medyan                      0.673645
+Rastgele ICC %2,5                        0.616793
+Rastgele ICC %97,5                       0.726356
+Alg ICC rastgele yüzdelik                   100.0
+Ölçüt ICC alt ≥ 0,75                         True
+Ölçüt ΔOMF GA < 0                            True
+Ölçüt yanlılık                              False
+KABUL EDİLEBİLİR UYUM                       False
+
+=== SelfPace — referans CV_vid50 (n = 162; <10 aralık nedeniyle çıkan 12) ===
+                                 Karşılaştırma   n   ICC  ICC alt  ICC üst  Yanlılık  Yanlılık alt  Yanlılık üst  UyS alt  UyS üst  Orantılı yanlılık eğimi  Orantılı p   OMF  OMF alt  OMF üst  Medyan fark     Ç1    Ç3     %5    %95  |fark|≤1 (%)  |fark|≤2 (%)                                                               En büyük 5
+                         algoritma vs CV_vid50 162 0.871    0.804    0.914    -0.815        -1.389        -0.253   -8.155    6.525                   -0.020       0.633 2.732    2.326    3.176       -0.569 -2.673 1.178 -6.694  5.694        30.864        51.852 NLS201 -17.88; NLS172 -11.75; NLS186 -10.94; NLS002 +10.10; WHC012 -8.77
+                      ayıklama yok vs CV_vid50 162 0.771    0.674    0.837     3.815         3.270         4.413   -3.500   11.131                   -0.048       0.243 4.024    3.513    4.580        3.192  0.740 6.316 -0.663 10.439        27.160        36.420 NLS002 +16.91; NLS198 +14.77; HC129 +13.80; WPD006 +13.25; NLS033 +11.33
+alg ∪ video (kaçanlar düzeltilmiş) vs CV_vid50 157 0.873    0.800    0.923    -1.923        -2.453        -1.419   -8.351    4.504                   -0.028       0.436 2.483    2.059    2.954       -1.233 -3.065 0.178 -7.794  1.696        38.217        57.325  NLS201 -17.86; NLS164 -17.79; NLS186 -10.94; NLS163 -9.53; NLS173 -9.06
+alg ∩ video (fazlalar düzeltilmiş) vs CV_vid50 162 0.970    0.951    0.981     0.486         0.217         0.773   -3.076    4.049                    0.007       0.715 1.067    0.838    1.324        0.000 -0.204 0.681 -1.832  4.569        69.136        79.630     NLS002 +8.02; NLS198 +5.97; NLS194 +5.78; NLS146 +5.46; NLS175 +5.40
+Görev                                    SelfPace
+Referans                                 CV_vid50
+n                                             162
+ΔOMF (alg − yok)                        -1.291622
+ΔOMF alt                                -1.951836
+ΔOMF üst                                 -0.62793
+Rastgele OMF medyan                      5.184925
+Rastgele OMF %2,5                        4.717238
+Rastgele OMF %97,5                       5.694654
+Alg OMF rastgele yüzdelik (küçük iyi)         0.0
+Rastgele ICC medyan                      0.687401
+Rastgele ICC %2,5                        0.630465
+Rastgele ICC %97,5                        0.73683
+Alg ICC rastgele yüzdelik                   100.0
+Ölçüt ICC alt ≥ 0,75                         True
+Ölçüt ΔOMF GA < 0                            True
+Ölçüt yanlılık                              False
+KABUL EDİLEBİLİR UYUM                       False
+
+=== SelfPace_matTURN — referans CV_vid (n = 90; <10 aralık nedeniyle çıkan 83) ===
+                               Karşılaştırma  n   ICC  ICC alt  ICC üst  Yanlılık  Yanlılık alt  Yanlılık üst  UyS alt  UyS üst  Orantılı yanlılık eğimi  Orantılı p   OMF  OMF alt  OMF üst  Medyan fark     Ç1    Ç3     %5    %95  |fark|≤1 (%)  |fark|≤2 (%)                                                             En büyük 5
+                         algoritma vs CV_vid 90 0.855    0.748    0.916     2.148         1.435         2.949   -5.369    9.665                    0.083       0.115 3.076    2.480    3.738        1.435 -0.382 4.080 -2.758  9.688        30.000        53.333   HC145 +13.13; HC150 +13.10; HC116 +12.63; HC114 +11.74; HC102 +10.91
+                      ayıklama yok vs CV_vid 90 0.586    0.409    0.714     6.322         5.325         7.331   -3.199   15.843                   -0.046       0.530 6.618    5.734    7.552        5.976  3.115 8.901 -0.909 15.153         8.889        15.556 HC150 +22.25; WPD029 +17.13; HC128 +15.77; NLS198 +15.74; HC129 +15.26
+alg ∪ video (kaçanlar düzeltilmiş) vs CV_vid 63 0.943    0.870    0.981    -0.351        -1.057         0.276   -5.719    5.017                    0.004       0.929 1.642    1.165    2.244        0.201 -1.347 0.812 -3.929  2.962        46.032        77.778   NLS124 -12.72; WHC012 -9.75; NLS069 -7.79; HC125 +4.25; WPD009 -4.08
+alg ∩ video (fazlalar düzeltilmiş) vs CV_vid 90 0.909    0.824    0.950     1.747         1.215         2.336   -3.897    7.392                    0.021       0.600 2.140    1.650    2.697        0.607 -0.301 3.466 -0.927  7.477        55.556        67.778      HC116 +10.83; HC145 +10.63; HC102 +9.84; HC150 +8.91; HC114 +7.83
+Görev                                    SelfPace_matTURN
+Referans                                           CV_vid
+n                                                      90
+ΔOMF (alg − yok)                                 -3.54182
+ΔOMF alt                                        -4.429256
+ΔOMF üst                                        -2.653999
+Rastgele OMF medyan                              7.648004
+Rastgele OMF %2,5                                6.867559
+Rastgele OMF %97,5                               8.549678
+Alg OMF rastgele yüzdelik (küçük iyi)                 0.0
+Rastgele ICC medyan                              0.514141
+Rastgele ICC %2,5                                 0.40134
+Rastgele ICC %97,5                               0.598544
+Alg ICC rastgele yüzdelik                           100.0
+Ölçüt ICC alt ≥ 0,75                                False
+Ölçüt ΔOMF GA < 0                                    True
+Ölçüt yanlılık                                      False
+KABUL EDİLEBİLİR UYUM                               False
+
+=== SelfPace_matTURN — referans CV_vid50 (n = 92; <10 aralık nedeniyle çıkan 81) ===
+                                 Karşılaştırma  n   ICC  ICC alt  ICC üst  Yanlılık  Yanlılık alt  Yanlılık üst  UyS alt  UyS üst  Orantılı yanlılık eğimi  Orantılı p   OMF  OMF alt  OMF üst  Medyan fark     Ç1    Ç3     %5    %95  |fark|≤1 (%)  |fark|≤2 (%)                                                             En büyük 5
+                         algoritma vs CV_vid50 92 0.850    0.741    0.914     1.882         1.067         2.723   -5.953    9.718                    0.089       0.104 3.158    2.569    3.817        1.435 -0.657 3.188 -3.187  9.416        21.739        51.087   HC150 +13.30; HC145 +12.85; HC116 +12.63; HC114 +11.74; HC102 +10.91
+                      ayıklama yok vs CV_vid50 92 0.579    0.399    0.708     6.086         5.066         7.099   -3.839   16.011                   -0.038       0.616 6.433    5.530    7.413        5.616  2.605 9.095 -1.507 15.129         9.783        18.478 HC150 +22.45; WPD029 +17.12; HC128 +15.77; NLS198 +15.74; HC129 +15.26
+alg ∪ video (kaçanlar düzeltilmiş) vs CV_vid50 63 0.934    0.854    0.979    -0.515        -1.270         0.149   -6.216    5.186                    0.016       0.732 1.826    1.323    2.467       -0.133 -1.383 0.796 -4.389  2.962        42.857        77.778    NLS124 -14.65; WHC012 -9.75; NLS069 -7.00; HC151 -4.42; HC125 +4.25
+alg ∩ video (fazlalar düzeltilmiş) vs CV_vid50 92 0.903    0.816    0.948     1.486         0.870         2.140   -4.590    7.563                    0.027       0.532 2.248    1.748    2.810        0.518 -0.241 3.146 -1.847  7.399        51.087        65.217     HC116 +10.83; HC145 +10.35; HC102 +9.84; HC150 +9.10; WPD008 -7.98
+Görev                                    SelfPace_matTURN
+Referans                                         CV_vid50
+n                                                      92
+ΔOMF (alg − yok)                                -3.274983
+ΔOMF alt                                        -4.177637
+ΔOMF üst                                        -2.371326
+Rastgele OMF medyan                              7.455169
+Rastgele OMF %2,5                                6.729492
+Rastgele OMF %97,5                               8.352552
+Alg OMF rastgele yüzdelik (küçük iyi)                 0.0
+Rastgele ICC medyan                              0.503005
+Rastgele ICC %2,5                                0.389622
+Rastgele ICC %97,5                               0.588581
+Alg ICC rastgele yüzdelik                           100.0
+Ölçüt ICC alt ≥ 0,75                                False
+Ölçüt ΔOMF GA < 0                                    True
+Ölçüt yanlılık                                      False
+KABUL EDİLEBİLİR UYUM                               False
+
+=== Olay düzeyi sınıflama (video dönüş bölümü ↔ algoritma penceresi) ===
+                               0                 1
+Görev                   SelfPace  SelfPace_matTURN
+Kayıt                        174               173
+Video bölüm                  592               767
+Kaçan                         77               111
+Olay duyarlılığı            0.87             0.855
+Pencere                      581               656
+Fazla pencere                 61                17
+Fazla oranı                0.105             0.026
+Kayıt başı kaçan (ort)     0.443             0.642
+Kayıt başı fazla (ort)     0.351             0.098
+Kaçanı olan kayıt %       40.805            48.555
+Fazlası olan kayıt %      25.287             7.514
+Spearman hata–kaçan        0.048             0.296
+p kaçan                    0.541             0.005
+Spearman hata–fazla        -0.13             -0.07
+p fazla                    0.098             0.514
+
+=== İkincil: CV_alg ve CV_vid ile model tahminleri (SelfPace; hız Hiz_tam + site) ===
+  CV_vid  PD–kontrol   1.53 [ -1.63;   4.69] p=0.341 n=162
+  CV_vid  Şiddet       1.46 [ -0.84;   3.76] p=0.209 n=81
+  CV_alg  PD–kontrol   2.52 [ -0.39;   5.43] p=0.089 n=162
+  CV_alg  Şiddet       0.82 [ -1.41;   3.05] p=0.466 n=81
+  CV_tum  PD–kontrol   2.58 [ -0.59;   5.76] p=0.109 n=162
+  CV_tum  Şiddet       1.46 [ -0.41;   3.32] p=0.124 n=81
+
+Doğrulama: CV_alg, E13c CV_kuvvet ile aynı olmalı (SelfPace): en büyük mutlak fark 0.00e+00 (n=162)
