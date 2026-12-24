@@ -44,15 +44,15 @@ def katsayi(veri, formul, terim):
 fig, eks = plt.subplots(1, 2, figsize=(7.2, 3.1), gridspec_kw={"width_ratios": [1.6, 1]})
 ax = eks[0]
 ax.axvspan(1.0, 1.3, color="#f0efec", zorder=0)
-ax.text(1.15, 0.6, "Speed-matching\nwindow 1.0–1.3 m/s", ha="center", va="bottom", color=GRI, fontsize=8)
+ax.text(1.15, 0.4, "Matching window", ha="center", va="bottom", color=GRI, fontsize=8)
 for g in ["Control", "PD"]:
     v = t[t.G == g]
     ax.scatter(v.Speed_01, v.CV_ana, s=22, marker=ISARET[g], color=RENK[g], edgecolor="white", linewidth=0.6,
                label=f"{g} (n = {len(v)})", zorder=2)
 ax.set_xlabel("Walking speed (m/s)")
 ax.set_ylabel("Single-support time CV (%)")
-ax.set_ylim(0, 22.5)
-ax.legend(frameon=False, loc="upper right")
+ax.set_ylim(0, 25.5)  # gösterge için veri üstünde boşluk
+ax.legend(frameon=False, loc="upper left", ncol=2, borderaxespad=0.1, columnspacing=1, handletextpad=0.2)
 ax.set_title("A. Speed and variability", loc="left", fontsize=9, color=MUREKKEP)
 ax = eks[1]
 ic, dis = pdg[pdg.Patoz_araliginda], pdg[~pdg.Patoz_araliginda]
@@ -83,17 +83,24 @@ for ax, (y, ad, bek) in zip(eks, [("CV_ana", "A. All intervals (primary)", 0.982
     rx = smf.ols("UPDRS10 ~ Speed_01 + C(Study)", data=v).fit().resid
     m = smf.ols("ry ~ rx", data=pd.DataFrame({"ry": ry, "rx": rx})).fit()
     xs = np.linspace(rx.min(), rx.max(), 100)
-    tah = m.get_prediction(pd.DataFrame({"rx": xs})).summary_frame()
+    # bant: raporlanan tam model (HC3, t), hız ve kohort ortalamada tutularak
+    tam = smf.ols(f"{y} ~ UPDRS10 + Speed_01 + C(Study)", data=v).fit(cov_type="HC3", use_t=True)
+    X0 = np.tile(tam.model.exog.mean(axis=0), (len(xs), 1))
+    X0[:, tam.model.exog_names.index("UPDRS10")] += xs
+    ort = X0 @ tam.params.values - v[y].mean()
+    se = np.sqrt(np.einsum("ij,jk,ik->i", X0, tam.cov_params().values, X0))
+    yari = stats.t.ppf(0.975, tam.df_resid) * se
     b, a, u, p = katsayi(v, f"{y} ~ UPDRS10 + Speed_01 + C(Study)", "UPDRS10")
     dogrula(f"{y} siddet egimi", b, bek, 0.0005)
     dogrula(f"{y} kismi egim = tam model", m.params.rx, b, 1e-9)
-    ax.fill_between(xs * 10, tah.mean_ci_lower, tah.mean_ci_upper, color=RENK["PD"], alpha=0.15, lw=0)
-    ax.plot(xs * 10, tah["mean"], color=RENK["PD"], lw=1.8)
+    ax.fill_between(xs * 10, ort - yari, ort + yari, color=RENK["PD"], alpha=0.15, lw=0)
+    ax.plot(xs * 10, ort, color=RENK["PD"], lw=1.8)
     ax.scatter(rx * 10, ry, s=18, color=RENK["PD"], edgecolor="white", linewidth=0.5)
     ax.axhline(0, color=GRI, lw=0.7, ls=":")
     ax.set_xlabel("Adjusted UPDRS total (points)")
     ax.set_title(ad, loc="left", fontsize=9, color=MUREKKEP)
-    ax.text(0.02, 0.97, f"{b:.2f} [{a:.2f}, {u:.2f}] per 10 points\np = {p:.3f}, n = {len(v)}",
+    ax.set_ylim(ry.min() - 0.6, ry.max() + 0.30 * (ry.max() - ry.min()))  # yazı noktaların üstünde kalsın
+    ax.text(0.02, 0.99, f"{b:.2f} [{a:.2f}, {u:.2f}] per 10 points\np = {p:.3f}, n = {len(v)}",
             transform=ax.transAxes, va="top", fontsize=8, color=GRI, bbox=dict(fc="white", ec="none", alpha=0.85, pad=1))
 eks[0].set_ylabel("Adjusted CV (percentage points)")
 plt.tight_layout()

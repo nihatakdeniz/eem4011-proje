@@ -6,9 +6,9 @@ Bütün sayılar `10_Analiz_Genisletilmis/` klasöründeki çalıştırılmış 
 
 ## Katkı cümlesi (tek cümle)
 
-**Türkçe:** Açık erişimli bir kuvvet algılayıcılı yürüme veri setinde (164 kişi) tek destek süresi değişkenliğinin, yürüme hızı ve kohort ayarlandıktan sonra da Parkinson hastalık şiddetiyle ilişkili olduğunu ve yaygın kullanılan hız eşleştirmesinin daha yaşlı ve (yaş ve kohort ayarlı) UPDRS'i daha yüksek hastaları dışarıda bıraktığını gösteriyoruz.
+**Türkçe:** Açık erişimli bir kuvvet algılayıcılı yürüme veri setinde (164 kişi) tek destek süresi değişkenliğinin, yürüme hızı ve kohort ayarlandıktan sonra da Parkinson hastalık şiddetiyle ilişkili olduğunu ve yayımlanmış bir hız eşleştirme aralığının (1,0–1,3 m/s) daha yaşlı ve (yaş ve kohort ayarlı) UPDRS'i daha yüksek hastaları dışarıda bıraktığını gösteriyoruz.
 
-**English:** In an open force-sensor gait dataset (164 participants), we show that single-support time variability remains associated with Parkinson's disease severity after adjusting for walking speed and cohort, and that the commonly used speed-matching approach excludes older patients and those with higher adjusted UPDRS scores.
+**English:** In an open force-sensor gait dataset (164 participants), we show that single-support time variability remains associated with Parkinson's disease severity after adjusting for walking speed and cohort, and that a published speed-matching window (1.0–1.3 m/s) excludes older patients and those with higher adjusted UPDRS scores.
 
 ## İddia tablosu
 

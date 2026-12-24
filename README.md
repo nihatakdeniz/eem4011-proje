@@ -4,7 +4,7 @@ EEM4011 Biyomedikal Uygulamalarında Programlama dersi projesi · Nihat Akdeniz 
 
 Bu depoda yalnız kod, çıktılı analiz defteri, şekiller ve özet tablolar vardır. **Ham veri yoktur.** Kod GaitPDB verisini çalışırken PhysioNet'ten belleğe okur; WearGait-PD verisi Synapse'ten ayrıca indirilmelidir.
 
-**English summary.** Code, analysis plans, saved outputs and summary tables for a study of single-support time variability, walking speed and disease severity in Parkinson's disease. Main data: PhysioNet GaitPDB (164 participants); independent data: WearGait-PD (Synapse syn52540892). No raw data are stored here. The primary models were designated in the code but not in a plan registered beforehand; plans for the additional analyses (`analiz/*PLANI.md`) were written after the primary results were known and before those analyses were run. Comments and logs are in Turkish.
+**English summary.** Code, analysis plans, saved outputs and summary tables for a study of single-support time variability, walking speed and disease severity in Parkinson's disease. Main data: PhysioNet GaitPDB (164 participants); independent data: WearGait-PD (Synapse syn52540892). No raw data are stored here. The primary models were designated in the code but not in a plan registered beforehand. Plans for most of the additional analyses (`analiz/*PLANI.md`) were written after the primary results were known and before those analyses were run; some analyses had no plan (for example the walkway-based CV in WearGait-PD, several checks of the severity model and `e19_tutarsizlik.py`). Comments and logs are in Turkish.
 
 ## Soru
 
@@ -31,7 +31,7 @@ Analiz örneklemi: 164 kişi (92 Parkinson, 72 kontrol; üç kohort: Ga, Ju, Si)
   - `CV_cop` (ikincil): basınç merkezi tabanlı, kural tabanlı dönüş tespitiyle dönüşler ayıklanmış. **Keşifsel:** video referansına göre doğrulanmadı.
 - **Modeller:** `CV ~ PD + kohort` ve `CV ~ PD + hız + kohort`; şiddet: `CV ~ UPDRS/10 + hız + kohort`. En küçük kareler, HC3 dayanıklı standart hata. Bootstrap'ta birim kişidir (2000 tekrar, tohum 4011).
 - **Ek analizler:** güvenilirlik (ICC), aracılık, örtüşme ağırlıklandırması, kohort bazında birleştirme (DerSimonian-Laird), spline, Holm düzeltmesi, 11 olay eşiğinde duyarlılık.
-- **Plan sırası:** Birincil modeller kodda önceden işaretlendi, ama önceden kaydedilmiş bir plana dayanmıyor. Ek analizlerin planları (`analiz/*PLANI.md`) birincil sonuçlar bilinirken, o analizler çalıştırılmadan önce yerel git deposuna kaydedildi. Bu, herkese açık bir ön kayıt değildir. (Bu dosyanın önceki sürümünde "analiz planı sonuçlardan önce kaydedildi" yazıyordu; doğru değildi, düzeltildi.)
+- **Plan sırası:** Birincil modeller kodda önceden işaretlendi, ama önceden kaydedilmiş bir plana dayanmıyor. Ek analizlerin **çoğunun** planı (`analiz/*PLANI.md`) birincil sonuçlar bilinirken, o analiz çalıştırılmadan önce yerel git deposuna kaydedildi. Planı olmayanlar: sağ ayak ve tanı × hız etkileşimi, şiddet modelinin yaş, etkili hasta ve sıra tabanlı kontrolleri, WearGait-PD'de yürüme yolu CV'si ve ona ait dayanıklılık kontrolleri, video karşılaştırmasının ek uyum istatistikleri ve E19. Bu, herkese açık bir ön kayıt değildir. (Bu dosyanın önceki sürümünde "analiz planı sonuçlardan önce kaydedildi" yazıyordu; doğru değildi, düzeltildi.)
 - Sonuçların kontrolleri `analiz/DOGRULAMA_GUNLUGU.md` dosyasında; makaledeki sayıların bağımsız yeniden hesabı `makale/sayi_denetimi/` klasöründe.
 
 ## Ana sonuçlar
@@ -53,10 +53,12 @@ CV yüzde puanı; köşeli parantez HC3 %95 güven aralığı.
 | Analiz | Sonuç |
 |---|---|
 | E12, E18: alternatif olay kuralları ve 20 N altı sıfırlama olmadan eşik taraması | Tahminlerin hepsi pozitif; şiddet güven aralığı 11 eşiğin yine 5'inde 0'ı dışarıda bırakıyor |
-| E13–E14: bağımsız veri (WearGait-PD, 100 hasta + 85 kontrol) | Şiddet eğimi 1,46 [0,26; 2,67], p = 0,018; hız ayarlı hasta–kontrol farkı **yok** (−0,01) |
+| E13: bağımsız veri (WearGait-PD, 100 hasta + 85 kontrol), **planlanan ölçü** (tabanlık CV'si) | Grup farkı 1,91 [−4,78; 8,60], şiddet eğimi 0,80 [−2,00; 3,59]: yön aynı, kesinlik yetersiz |
+| E13–E14: aynı veri, **sonradan seçilen ölçü** (yürüme yolu CV'si) | Şiddet eğimi 1,46 [0,26; 2,67], p = 0,018; hasta–kontrol farkı hız ayarsız 1,75 [0,39; 3,12], hız ayarlı −0,01 [−1,12; 1,10]. Kontrollerin 51'i hastası olmayan bir merkezden geldiği için bu karşılaştırma sonuç vermez |
 | E17: aynı ilişkinin dayanıklılığı | En etkili 3 hasta çıkınca 0,51 [−0,20; 1,23] → bağımsız veri yalnız **kısmi destek** veriyor |
 | E17: GaitPDB'de sağ ayak | Şiddet 0,87 (p = 0,044); hasta–kontrol farkı belirsiz 0,88 [−0,21; 1,98] |
 | E15–E16, E18: dönüş ayıklamanın video ile karşılaştırması | Önceden belirlenen uyum ölçütü sağlanmadı; ölçü keşifsel |
+| E19: tutarsızlık denetiminden sonra eklenen sayılar (planı yok) | GaitPDB'de iki ayak ve dönüşsüz şiddet eğimi 0,47 [−0,19; 1,14]; tek/çift güvenilirlik hastada 0,58, kontrolde 0,29 |
 
 WearGait-PD: Anderson ve ark., *Scientific Data* 2026, doi:10.1038/s41597-026-06806-2; Synapse syn52540892 (CC BY 4.0).
 

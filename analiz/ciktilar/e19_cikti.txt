@@ -1,0 +1,112 @@
+bolme    grup   n    icc    alt    ust     sb
+ yari    Tümü 164 0.4052 0.2342 0.5347 0.5767
+ yari      PD  92 0.4337 0.2283 0.5980 0.6051
+ yari Kontrol  72 0.2540 0.0638 0.4290 0.4051
+  tek    Tümü 164 0.5196 0.3506 0.6483 0.6838
+  tek      PD  92 0.5839 0.3813 0.7257 0.7373
+  tek Kontrol  72 0.2879 0.0877 0.4710 0.4471
+   Site  PD  n    yas  yas_sd   hiz  hiz_sd    cv  cv_sd
+Bayview   0 51 78.667   5.922 0.915   0.256 6.948  3.328
+   JHOC   0  3 68.333  16.258 1.165   0.202 4.976  2.211
+   JHOC   1 72 66.222   8.665 1.012   0.247 7.187  7.864
+     VA   0 31 67.258   8.679 1.213   0.140 3.547  1.191
+     VA   1 28 69.143   7.001 1.096   0.219 5.211  3.889
+              ad   n   tahmin      alt     ust      p                                      formul
+      iki_cop_M1 164   1.0230   0.1143  1.9316 0.0276  CV_iki_ayak_cop ~ PD + Speed_01 + C(Study)
+     iki_cop_sid  90   0.4717  -0.1930  1.1363 0.1619 CV_iki_ayak_cop ~ U10 + Speed_01 + C(Study)
+       motor_cop  90   0.5650  -0.2889  1.4188 0.1919          CV_cop ~ M10 + Speed_01 + C(Study)
+          hy_cop  92   1.8501  -0.6424  4.3427 0.1437    CV_cop ~ HoehnYahr + Speed_01 + C(Study)
+  dis_yas_kohort  92   5.3548   1.6315  9.0781 0.0053                        Age ~ dis + C(Study)
+       dis_motor  90   3.5061   0.0928  6.9194 0.0442               UPDRSM ~ dis + Age + C(Study)
+   koh_ana_M1_Ga  46   0.9893  -0.3807  2.3593 0.1526                      CV_ana ~ PD + Speed_01
+  koh_ana_sid_Ga  28   0.5348  -0.3972  1.4668 0.2484                     CV_ana ~ U10 + Speed_01
+   koh_cop_M1_Ga  46   1.4659   0.3398  2.5921 0.0119                      CV_cop ~ PD + Speed_01
+  koh_cop_sid_Ga  28   0.1220  -0.8726  1.1167 0.8026                     CV_cop ~ U10 + Speed_01
+   koh_ana_M1_Ju  54   0.3544  -1.7797  2.4885 0.7402                      CV_ana ~ PD + Speed_01
+  koh_ana_sid_Ju  29   1.8548  -0.0285  3.7380 0.0533                     CV_ana ~ U10 + Speed_01
+   koh_cop_M1_Ju  54   0.4748  -1.4680  2.4176 0.6258                      CV_cop ~ PD + Speed_01
+  koh_cop_sid_Ju  29   1.4008  -0.5864  3.3879 0.1593                     CV_cop ~ U10 + Speed_01
+   koh_ana_M1_Si  64   2.1415   0.5394  3.7437 0.0096                      CV_ana ~ PD + Speed_01
+  koh_ana_sid_Si  33   1.0382   0.0778  1.9987 0.0350                     CV_ana ~ U10 + Speed_01
+   koh_cop_M1_Si  64   0.9049  -0.2702  2.0799 0.1288                      CV_cop ~ PD + Speed_01
+  koh_cop_sid_Si  33   0.8528   0.1595  1.5462 0.0176                     CV_cop ~ U10 + Speed_01
+          es_ana  96   1.2333   0.0435  2.4231 0.0424                                   Student t
+          es_cop  96   1.2827   0.3653  2.2002 0.0066                                   Student t
+          es_iki  96   1.4218   0.3395  2.5042 0.0106                                   Student t
+          es_sag  96   0.7248  -0.4773  1.9269 0.2342                                   Student t
+updrs_hiz_kohort  90 -14.9617 -25.6180 -4.3054 0.0065                 UPDRS ~ Speed_01 + C(Study)
+    wg_hiz_farki 185  -0.1232  -0.2114 -0.0349 0.0065                      Hiz_tam ~ PD + C(Site)
+    wg_yas_farki 185   1.2306  -3.1600  5.6213 0.5809                          Yas ~ PD + C(Site)
+        wg_va_M0  59   1.6643   0.1036  3.2249 0.0370                                 CV_yol ~ PD
+        wg_va_M1  59   0.4942  -0.3682  1.3566 0.2559                       CV_yol ~ PD + Hiz_tam
+wg_bayviewsiz_M1 134  -0.3572  -1.7428  1.0285 0.6109             CV_yol ~ PD + Hiz_tam + C(Site)
+          wg_sec  91   4.4548   0.1248  8.7848 0.0439                UPDRS3 ~ dis + Yas + C(Site)
+   wg_sec_yassiz  91   4.7086   0.4951  8.9222 0.0289                      UPDRS3 ~ dis + C(Site)
+      wg_sec_yas 100   2.9855  -0.3389  6.3099 0.0778                         Yas ~ dis + C(Site)
+  wg_sec_etkili3  88   4.7906   0.6198  8.9614 0.0249                UPDRS3 ~ dis + Yas + C(Site)
+  wg_sec_siddet3  88   3.5796  -0.7325  7.8918 0.1025                UPDRS3 ~ dis + Yas + C(Site)
+   wg_tab_M1_tam 173   2.6578  -1.4168  6.7324 0.1996             CV_ana ~ PD + Hiz_tam + C(Site)
+     wg_sec_plan  52   3.5561  -1.6903  8.8025 0.1793                UPDRS3 ~ dis + Yas + C(Site)
+    wg_tab_I_III  22  -0.3532  -4.1430  3.4366 0.8470               CV_ana ~ UI10 + Hiz + C(Site)
+       wg_kuv_M1 110   2.6731  -1.8873  7.2335 0.2478              CV_kuvvet ~ PD + Hiz + C(Site)
+      wg_kuv_sid  48  -0.1478  -3.3383  3.0426 0.9260             CV_kuvvet ~ U10 + Hiz + C(Site)
+    wg_CV_alg_M1 162   2.5211  -0.3891  5.4312 0.0890             CV_alg ~ PD + Hiz_tam + C(Site)
+   wg_CV_alg_sid  81   0.8208  -1.4098  3.0514 0.4659            CV_alg ~ U10 + Hiz_tam + C(Site)
+    wg_CV_vid_M1 162   1.5285  -1.6318  4.6888 0.3409             CV_vid ~ PD + Hiz_tam + C(Site)
+   wg_CV_vid_sid  81   1.4615  -0.8365  3.7596 0.2092            CV_vid ~ U10 + Hiz_tam + C(Site)
+                anahtar      deger
+          dis_motor_ham     1.5778
+        dis_motor_ham_p     0.3584
+          updrs_hiz_rho    -0.0741
+        updrs_hiz_rho_p     0.4876
+            yas_hiz_rho    -0.4073
+          yas_hiz_rho_p     0.0001
+         updrs_hiz_ic_r     0.3560
+         updrs_hiz_ic_p     0.0089
+         updrs_hiz_ic_n    53.0000
+      spline_azalma_ana    24.4011
+      spline_azalma_cop    38.9062
+            sure_med_Ga   121.1715
+            sure_min_Ga   121.1715
+            sure_max_Ga   121.1715
+             yol_med_Ga   131.2893
+            sure_med_Ju    90.5836
+            sure_min_Ju    40.3272
+            sure_max_Ju   263.6315
+             yol_med_Ju   108.2381
+            sure_med_Si   121.1715
+            sure_min_Si   121.1715
+            sure_max_Si   121.1715
+             yol_med_Si   140.0137
+      e12_atilan_Y0_20N     0.0000
+      e12_aralik_Y0_20N 15637.0000
+     e12_atilan_Y1_egim     0.0000
+     e12_aralik_Y1_egim 15416.0000
+    e12_atilan_Y2_taban     2.0000
+    e12_aralik_Y2_taban 15414.0000
+   e12_atilan_Y3_tepe10    13.0000
+   e12_aralik_Y3_tepe10 15402.0000
+             wg_sec_loo    36.0000
+           wg_sec_loo_N    91.0000
+             gp_sec_loo     0.0000
+           gp_sec_loo_N    90.0000
+                 ayni_n   167.0000
+          ayni_tabanlik     9.2316
+               ayni_yol     6.0371
+               ayni_rho     0.5871
+           yol_sapma_ms   -10.3637
+        yol_ort_sure_ms   359.9254
+            hata_ici_sd    26.5784
+      tab_yontem_M1_min     0.4953
+      tab_yontem_M1_max     2.3365
+ tab_yontem_M1_sifirici     3.0000
+     tab_yontem_sid_min    -1.4345
+     tab_yontem_sid_max     0.1813
+tab_yontem_sid_sifirici     3.0000
+             tab_M2_min     0.3912
+             tab_M2_max     2.2955
+           tab_sid2_min    -1.8976
+           tab_sid2_max     5.4103
+                wg_hy_n    95.0000
+                wg_u3_n    91.0000
+                gp_hy_n    92.0000

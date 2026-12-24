@@ -50,7 +50,7 @@ Patoz 2023 (eşleştirilmiş, dönüşler elle çıkarılmış): kontrol %3,6, P
   Patoz: PD 5,0 ± 2,1, kontrol 3,6 ± 1,1; fark 1,4; p < 0,001; d ≈ 0,80.
 - Ana CV: PD 9,16 ± 3,18, kontrol 7,92 ± 2,52; p = 0,042; d = 0,42. Sağ tek destek CV: p = 0,23 (anlamlı değil).
 - Ortalama tek destek süresi PD'de kısa (0,37 / 0,40 s, p = 0,0016) — Patoz'un "mutlak tek destek süresi PD'de kısa" bulgusuyla aynı yön.
-- Yorum: **Kısmi yeniden üretim.** Yön ve kontrol düzeyi tutuyor; PD değeri ve etki büyüklüğü Patoz'dan küçük. Olası nedenler: dönüşler elle değil kuralla ayıklandı; Patoz'un iki ayağı nasıl birleştirdiği ve hangi 39 kontrolü aldığı bilinmiyor.
+- Yorum: **Kısmi yeniden üretim.** Yön ve kontrol düzeyi tutuyor; PD değeri ve etki büyüklüğü Patoz'dan küçük. Olası nedenler: dönüşler elle değil kuralla ayıklandı; Patoz'un hangi 39 kontrolü aldığı bilinmiyor. (Düzeltme, 24 Aralık 2026: Patoz'un iki ayağın ortalamasını aldığı makalesinde yazıyor; burada önce "bilinmiyor" denmişti. İki ayak birlikte alınınca bizim eşleştirilmiş fark 1,42, p = 0,011; bkz. E19.)
 - Doğrulama: Student t-testi kütüphane kullanılmadan elle yeniden hesaplandı (aralık bağımsız olarak yeniden seçildi): t = 2,214, df = 94, p = 0,0293, d = 0,455 → kütüphane sonucuyla aynı.
 
 ## Hücre 5 — tüm örneklem, hız ayarlı model (`hucre5_cikti.txt`, `tablo_tum_orneklem_modeller.csv`)
@@ -413,3 +413,13 @@ Tabanlık CV'sinin neden yüksek olduğunu ayırmak için yürüme yolu temaslar
 - **C:** pencere dışı–içi CV farkı kohort ayarlı 1,20 (p = 0,106), hız ayarlı −0,37 (p = 0,65); planlanan üçlü Holm: motor 0,040, dönüş ayıklamalı 0,055, H&Y 0,112; iki hastanın (NLS124, NLS201) tek tek çıkarılması WearGait şiddet GA'sına sıfırı sokuyor.
 - **Literatür:** Peterson 2020 (doi 10.3233/JPD-191682) kural tabanlı elemede "tek destek / swing süresi yok" diye elenmişti, çünkü özetinde swing değişkenliği geçmiyor; tam metinde var. Makaleye karşıt bulgu olarak eklendi (eşit hızda swing değişkenliği farkı yok, p = 0,344). Özet düzeyinde kural tabanlı elemenin böyle çalışmaları kaçırabileceği taramanın sınırlılığıdır.
 - Doğrulama: `15_Makale/denetim/` 1485 satır, uyuşmayan 0.
+
+## E19 — Tutarsızlık denetiminden sonra eklenen sayılar (24 Aralık 2026)
+- **Önceden planı yoktur.** Bir kısmı daha önce hesaplanmış ama raporlanmamıştı, bir kısmı denetimde ilk kez hesaplandı. Makalede ek S6 ve Tablo S16–S19'da böyle yazıldı.
+- Betik `e19_tutarsizlik.py`, çıktı `e19_cikti.txt`, tablolar `tablo_e19_*.csv`.
+- **Doğrulama:** `15_Makale/denetim/yeniden_hesapla_e19.py` aynı değerleri formül paketi kullanmadan (elle kurulan en küçük kareler ve HC3) yeniden hesapladı; makaledeki sayılarla uyuşmayan yok.
+- **Çıkan sonuçlar:**
+  - WearGait-PD: 85 kontrolün 51'i hastası olmayan merkezden (Bayview). Merkez ayarlanınca hastalar 0,12 m/s daha yavaş (p = 0,006), yaş farkı yok. "Kontroller daha yaşlıydı ve benzer hızda yürüdü" açıklaması yanlıştı, düzeltildi. Yalnız VA'da hız ayarlı fark 0,49 [−0,37; 1,36].
+  - WearGait-PD'de pencere dışı hastaların motor puan farkı kırılgan: 91 hastadan 36'sının herhangi biri çıkınca güven aralığı sıfırı içeriyor.
+  - GaitPDB: iki ayak ve dönüşsüz şiddet eğimi 0,47 [−0,19; 1,14]; pencere dışı–içi yaş farkı kohort ayarlı 5,4 yıl [1,6; 9,1]; motor puan farkı 3,5 [0,1; 6,9].
+  - Güvenilirlik tek/çift: hasta 0,58, kontrol 0,29; ilk/ikinci yarı 0,41.
